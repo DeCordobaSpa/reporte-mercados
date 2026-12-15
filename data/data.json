@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T04:12:52+00:00",
+ "generado": "2026-12-15T04:13:31+00:00",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -276,26 +276,18 @@
   {
    "tema": "oro",
    "nombre": "Oro",
-   "titulo": "McEwen obtiene US$35 millones pagaderos en oro para construir mina mexicana",
-   "fuente": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEVjZE0wUzJSZEp3emRJUlVqM3hmZ1dVZkE1dDVEMjhhbkFSLXlqWHpCbEZLbERLaXpNOV9YQlc0SEhOUmhuQzBob20zMU5yZEpERW9NNnA0VGxfeTFwVXZldE0yVlc0c3hnLW84X3VYM29XZlk3SXFLTWZnbG5fSE5kUU8xNHluNTZuUDM2WlhaSF8xc0Y3Z3BIckRDUGFfdElBWEdFVUZ2ekwwR2Z1Tl9DZw?oc=5",
-   "fecha": "2026-12-14T20:28:54+00:00"
-  },
-  {
-   "tema": "oro",
-   "nombre": "Oro",
    "titulo": "Trading por cuenta propia de oro mientras los futuros de oro caen por debajo de su área de valor hoy",
    "fuente": "investingLive",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3lqSmZtc3lBN1ExTTB1NUptcHlhTGxyeVBUT2dvUnhBOVZialNXWXAwUzRmZkpkeDNlWDgzN04taGlWX2Y1OWxGUUxMM1BiazhFTkNUU0t6QktTREJjWjRJMkxyX3FOLVVqVnVZUHJ0MWg5RG05Y3o1d3JzS2FPV3NXV1I4aHNQZHp6UEREb09ma3BCUFQ3QVNfRWZnSFBaaGFIekwzSzgtYUpxdDVzN0xQLXN1QjYxNURRVzhtbklpb1B6M1NHc1BrQndVcldJV0dnQ01KQQ?oc=5",
    "fecha": "2026-12-14T18:16:33+00:00"
   },
   {
-   "tema": "brent",
-   "nombre": "Petróleo",
-   "titulo": "Previsión del precio del petróleo: ¿hasta dónde puede subir o bajar?",
-   "fuente": "Rankia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1NQUmpObWpHelRla2lyTUlCN2dtU0RJVXhYYWpQSC1DSGVPYXJBeEM1V0luZzIxMjNOaGlHdm9aR0RHTjY0TFRJdnhrVzBTSVZJWUJUSHlBa05XRk9DYlFuRTFHSTFsYUh3cllKZEhFNGNwemJoQzRaUlh3b3IzT2hXbFY2eWNJaHc?oc=5",
-   "fecha": "2026-12-14T08:21:11+00:00"
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "McEwen obtiene US$35 millones pagaderos en oro para construir mina mexicana",
+   "fuente": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEVjZE0wUzJSZEp3emRJUlVqM3hmZ1dVZkE1dDVEMjhhbkFSLXlqWHpCbEZLbERLaXpNOV9YQlc0SEhOUmhuQzBob20zMU5yZEpERW9NNnA0VGxfeTFwVXZldE0yVlc0c3hnLW84X3VYM29XZlk3SXFLTWZnbG5fSE5kUU8xNHluNTZuUDM2WlhaSF8xc0Y3Z3BIckRDUGFfdElBWEdFVUZ2ekwwR2Z1Tl9DZw?oc=5",
+   "fecha": "2026-12-14T20:28:54+00:00"
   },
   {
    "tema": "brent",
@@ -304,6 +296,14 @@
    "fuente": "El Periodista",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1l0YjZSbVFRenY3cllIWkg2bjh1Q2x2RExabDN6ZXVxOHUxZE1jQk55am9zTThzYWRBOWl0b2otMnJmNFRfTmFkMzlUcHZTVnRLaWk1dXFzY3lnelZzVWxjaVoxLVpKVzgyYVpIbllTcEI2ZVoxMUZreHFRVGQ5SzZMaXFMLWVNYVFlU0t3bkstWm9Rdy04OGhZYi1sbkgycDgzMWlkS1FadTM1dVB3cU1UT2pUZWRnd0k2TkRPR3lIQQ?oc=5",
    "fecha": "2026-12-14T13:31:59+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "Previsión del precio del petróleo: ¿hasta dónde puede subir o bajar?",
+   "fuente": "Rankia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1NQUmpObWpHelRla2lyTUlCN2dtU0RJVXhYYWpQSC1DSGVPYXJBeEM1V0luZzIxMjNOaGlHdm9aR0RHTjY0TFRJdnhrVzBTSVZJWUJUSHlBa05XRk9DYlFuRTFHSTFsYUh3cllKZEhFNGNwemJoQzRaUlh3b3IzT2hXbFY2eWNJaHc?oc=5",
+   "fecha": "2026-12-14T08:21:11+00:00"
   },
   {
    "tema": "brent",
@@ -368,46 +368,6 @@
    "fuente": "Diario Estrategia",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREVZRWQxYl9XQUNQc3FSM251aHBBc2REWG9qVTFZQlNEZlhIeTR5dUhpaGtiR0V6SWhjLW5SOHJnbUpFeU1xM1RJY0lmbVI2eG5keEF1UEVsbXpDZjBKRXRURUtoY0JRR2JvRS1RQ3BGYkRkbnctbjJuSTZvVlhZaHFLSzRjY0RCN2NlZFp6RkpyY2pORkN6YWFGd3ZHR0s3a0t2Y2cwRzBZZnlzZFU4TlRLenRBQ3JiYWxMTzFjUUI?oc=5",
    "fecha": "2026-12-14T12:13:24+00:00"
-  },
-  {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "Xi Jinping cuestiona los aranceles de Trump y advierte sobre los efectos del proteccionismo",
-   "fuente": "Rumbo Minero",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2p5UWl3b01FeXpGY0E0S3J1X3hRbUtBbTEtQ2NFSDZTOHFxUTJNVGNtLTk5ZC1qaFJQR09UNWZFbWI2dWZMTHR6aFM3M1dYdmNnU2VLQk13UmlWallsMW5mdWVFbkxKSHlfenFCNllYVDJ4cUJQTG9JWWNLTVJ2eE1za0tkVHFnWkRFVXlWaFVpRThzdWpaMmFPd1FRMG9yZzloU1lNNXl4cTE0SkxmaC1xeUVNZWxBQ0MwczQ4NHNMLUlqclpJS0lTd2Vvdw?oc=5",
-   "fecha": "2026-12-14T18:13:43+00:00"
-  },
-  {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "Otro petrolero atacado en el Estrecho de Ormuz, pero este sigue navegando",
-   "fuente": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnAyU3ZNMF9BWks5TjY5dDRrSXltWFFJbDc5VDl2dGZ3RWFBTkRrVGtOWkFsV1U3cGhMUFdaYkRIZGE1ODZ4b3BRVUIzajlDLVBpaW9EelBDNm9rbFc5SWx1RjdrZGdjNkRQU1NzNHFhdGZFTllTa0FnTGlxLUxvb3RGRnZYRzVYRnczVm1kQjdrN2J3Ykk0eGExSEk0UWdnRmI4N3pTc01fUkkzTnFFVHhJSkN5ckJ1SVE?oc=5",
-   "fecha": "2026-12-15T01:19:04+00:00"
-  },
-  {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "Ideas de trading Ammonium Sulphate FOB China (Argus) Futures (Apr 2027): CBOT:AMSJ2027",
-   "fuente": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12SXRwUWFwVlFlWGtERVBJa3VEaGJYOHBDRF9mVkstT1Q1U1VKblpZejNjeDRHQW1YRlVlSUI2NjNNaTBJQ0hXOEhWaXAtdXNULW9aMW1nQW1QM1JqbG1pLUUwR2YxUXRFdFlkcFRTeDZCbVRCOWJrRERR?oc=5",
-   "fecha": "2026-12-14T16:38:23+00:00"
-  },
-  {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "Trump y Xi exponen sus diferencias en el G20 a semanas de vencer la tregua arancelaria",
-   "fuente": "AgroLatam",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHlwakF0Y2Yxbzl4ZDlsRV8tYmtDQU9xaFRIMmluR25wdk5YT3BrRl9zRVJqU3UtVlY2WEhTenJLSG5BNTdudUIzM0wtdG5kN3ROLTYxclhldDQ3bkxoZ2xtTmY3MldZMHRIYWtvbHRwTFprbjRyWHJSU2dqUTFZTW9OM3d5Z2JUTDAyWHJrdFBRS1dYc0djbVRKdDdUOW9Lem5wRkpsRTFlZ1lWR2NTUnYxbFNraHpLd2hqR0U2U01iemxjTy1yNTln?oc=5",
-   "fecha": "2026-12-14T18:34:24+00:00"
-  },
-  {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "La industria química del carbón de China se resiente por el alza de los precios de las materias primas",
-   "fuente": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkhqX0tuYmdZLXNzQnFPS1c3QkJCWW9qbmhQUkRjLVczZEN3MnZBelVUb1FmOGwxUzhOWDIwbVNSN21URERDc1plQXlpeW5RZ195R0tPOG1oNTFzS2ZNNThKdmdGSTZFSGtNRWFGTXNpVkdZTXh5Ml9UekhnNHJtbDI5MVJnQjdtZzlxbXVNWEVKbVRwVGlvM2htelVtdlNUaVRxOTBtLU9WajBPUmwwYWlWZGpBeDhuNlB6dHlBaHFXYmk3b2FmU3Z5QUtDWlRUSGx3ZExHNlhhcHpzUVZrM3lKbUJpdTVQOHA4SQ?oc=5",
-   "fecha": "2026-12-14T07:40:00+00:00"
   }
  ],
  "eventos": [
