@@ -2,7 +2,7 @@ const NOMBRES = {usdclp: "Dólar", cobre: "Cobre", oro: "Oro", brent: "Brent"};
 const fmtDia = f => { const d = new Date(f + "T12:00:00"); return d.toLocaleDateString("es-CL", {weekday: "short"}).replace(".", "") + " " + d.toLocaleDateString("es-CL", {day: "2-digit", month: "2-digit"}); };
 const fmtFecha = f => new Date(f + "T12:00:00").toLocaleDateString("es-CL", {weekday: "short", day: "2-digit", month: "short"});
 const fmtNum = (v, d) => v == null ? "–" : v.toLocaleString("es-CL", {minimumFractionDigits: d, maximumFractionDigits: d});
-let datos = null, filtro = "Todas";
+let datos = null, filtro = "Todas", filtroN = "Todas";
 
 async function cargar() {
   document.getElementById("actualizado").textContent = "Cargando…";
@@ -63,6 +63,7 @@ function pintar() {
       <tbody>${filas}</tbody></table>${extra}</article>`);
   }
   pintarEventos();
+  pintarNoticias();
   const av = [...(datos.errores || [])];
   if (datos.instrumentos.some(i => i.serie.some(x => x.dudoso))) av.push("⚠ marca días donde la fuente entrega valores incoherentes.");
   document.getElementById("avisos").textContent = av.join(" ");
@@ -82,6 +83,22 @@ function pintarEventos() {
       <div><div><b>${e.titulo}</b></div><div class="small muted">${e.detalle || ""}</div>
       <div>${(e.afecta || []).map(a => `<span class="tag">${NOMBRES[a] || a}</span>`).join("")}<span class="tag">${e.categoria}</span></div></div></li>`;
   }).join("") : `<li class="muted">Sin eventos en esta categoría.</li>`;
+}
+
+function pintarNoticias() {
+  const ns = datos.noticias || [];
+  const temas = ["Todas", ...new Set(ns.map(n => n.nombre))];
+  document.getElementById("filtrosN").innerHTML = temas.map(c =>
+    `<button class="chip ${c === filtroN ? "on" : ""}" data-c="${c}">${c}</button>`).join("");
+  document.querySelectorAll("#filtrosN .chip").forEach(b => b.onclick = () => { filtroN = b.dataset.c; pintarNoticias(); });
+  const esc = t => t.replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const lista = ns.filter(n => filtroN === "Todas" || n.nombre === filtroN)
+    .sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, filtroN === "Todas" ? 12 : 99);
+  document.getElementById("noticias").innerHTML = lista.length ? lista.map(n => {
+    const h = Math.max(0, Math.round((Date.now() - new Date(n.fecha)) / 36e5));
+    return `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>
+      <div class="small muted">${esc(n.fuente)} · hace ${h < 1 ? "menos de 1 h" : h + " h"} <span class="tag">${n.nombre}</span></div></li>`;
+  }).join("") : `<li class="muted">Sin noticias recientes.</li>`;
 }
 
 document.getElementById("recargar").onclick = cargar;

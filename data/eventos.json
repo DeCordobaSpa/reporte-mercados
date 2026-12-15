@@ -3,110 +3,6 @@
  "nota": "Fechas verificadas en las fuentes oficiales indicadas.",
  "eventos": [
   {
-   "fecha": "2027-01-27",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-03-17",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-04-28",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-06-09",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-07-28",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-09-15",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-10-27",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
-   "fecha": "2027-11-17",
-   "categoria": "Tasas",
-   "titulo": "Fed: decisión de tasa (FOMC)",
-   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "federalreserve.gov"
-  },
-  {
    "fecha": "2026-12-15",
    "categoria": "Tasas",
    "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
@@ -117,84 +13,64 @@
    "fuente": "bcentral.cl"
   },
   {
-   "fecha": "2027-01-26",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
+   "fecha": "2026-12-25",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Navidad",
+   "detalle": "Sin operaciones",
    "afecta": [
-    "usdclp"
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
    ],
-   "fuente": "bcentral.cl"
+   "fuente": "NYSE"
   },
   {
-   "fecha": "2027-03-30",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
+   "fecha": "2026-12-31",
+   "categoria": "China",
+   "titulo": "PMI manufacturero China (dic 2026)",
+   "detalle": "Fecha aproximada (se publica el último día del mes)",
    "afecta": [
+    "cobre",
     "usdclp"
    ],
-   "fuente": "bcentral.cl"
+   "fuente": "stats.gov.cn"
   },
   {
-   "fecha": "2027-04-27",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
+   "fecha": "2027-01-01",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Año Nuevo",
+   "detalle": "Sin operaciones",
    "afecta": [
-    "usdclp"
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
    ],
-   "fuente": "bcentral.cl"
+   "fuente": "NYSE"
   },
   {
-   "fecha": "2027-06-15",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
+   "fecha": "2027-01-08",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (dic 2026)",
+   "detalle": "08:30 NY",
    "afecta": [
-    "usdclp"
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
    ],
-   "fuente": "bcentral.cl"
+   "fuente": "bls.gov"
   },
   {
-   "fecha": "2027-07-27",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
+   "fecha": "2027-01-08",
+   "categoria": "Inflación",
+   "titulo": "IPC Chile (dic 2026)",
+   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
    "afecta": [
     "usdclp"
    ],
-   "fuente": "bcentral.cl"
-  },
-  {
-   "fecha": "2027-08-31",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
-   "afecta": [
-    "usdclp"
-   ],
-   "fuente": "bcentral.cl"
-  },
-  {
-   "fecha": "2027-10-26",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
-   "afecta": [
-    "usdclp"
-   ],
-   "fuente": "bcentral.cl"
-  },
-  {
-   "fecha": "2027-12-14",
-   "categoria": "Tasas",
-   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
-   "detalle": "Comunicado 18:00 hora de Chile",
-   "afecta": [
-    "usdclp"
-   ],
-   "fuente": "bcentral.cl"
+   "fuente": "ine.gob.cl"
   },
   {
    "fecha": "2027-01-13",
@@ -210,6 +86,76 @@
    "fuente": "bls.gov"
   },
   {
+   "fecha": "2027-01-18",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Martin Luther King Jr.",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-01-26",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2027-01-27",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
+  },
+  {
+   "fecha": "2027-01-31",
+   "categoria": "China",
+   "titulo": "PMI manufacturero China (ene 2027)",
+   "detalle": "Fecha aproximada (se publica el último día del mes)",
+   "afecta": [
+    "cobre",
+    "usdclp"
+   ],
+   "fuente": "stats.gov.cn"
+  },
+  {
+   "fecha": "2027-02-05",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (ene 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-02-08",
+   "categoria": "Inflación",
+   "titulo": "IPC Chile (ene 2027)",
+   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "ine.gob.cl"
+  },
+  {
    "fecha": "2027-02-11",
    "categoria": "Inflación",
    "titulo": "IPC EE.UU. (ene 2027)",
@@ -223,9 +169,105 @@
    "fuente": "bls.gov"
   },
   {
+   "fecha": "2027-02-15",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Día de los Presidentes",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-02-28",
+   "categoria": "China",
+   "titulo": "PMI manufacturero China (feb 2027)",
+   "detalle": "Fecha aproximada (se publica el último día del mes)",
+   "afecta": [
+    "cobre",
+    "usdclp"
+   ],
+   "fuente": "stats.gov.cn"
+  },
+  {
+   "fecha": "2027-03-05",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (feb 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-03-08",
+   "categoria": "Inflación",
+   "titulo": "IPC Chile (feb 2027)",
+   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "ine.gob.cl"
+  },
+  {
    "fecha": "2027-03-10",
    "categoria": "Inflación",
    "titulo": "IPC EE.UU. (feb 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-03-17",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
+  },
+  {
+   "fecha": "2027-03-26",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Viernes Santo",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-03-30",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2027-04-02",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (mar 2027)",
    "detalle": "08:30 NY",
    "afecta": [
     "usdclp",
@@ -249,165 +291,45 @@
    "fuente": "bls.gov"
   },
   {
-   "fecha": "2027-05-12",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (abr 2027)",
-   "detalle": "08:30 NY",
+   "fecha": "2027-04-27",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
    "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
+    "usdclp"
    ],
-   "fuente": "bls.gov"
+   "fuente": "bcentral.cl"
   },
   {
-   "fecha": "2027-06-10",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (may 2027)",
-   "detalle": "08:30 NY",
+   "fecha": "2027-04-28",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY",
    "afecta": [
     "usdclp",
     "cobre",
     "oro",
     "brent"
    ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-07-14",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (jun 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-08-11",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (jul 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-09-14",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (ago 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-10-14",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (sep 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-11-10",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (oct 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-12-10",
-   "categoria": "Inflación",
-   "titulo": "IPC EE.UU. (nov 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-01-08",
-   "categoria": "Empleo",
-   "titulo": "Empleo EE.UU. (dic 2026)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-02-05",
-   "categoria": "Empleo",
-   "titulo": "Empleo EE.UU. (ene 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-03-05",
-   "categoria": "Empleo",
-   "titulo": "Empleo EE.UU. (feb 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
-  },
-  {
-   "fecha": "2027-04-02",
-   "categoria": "Empleo",
-   "titulo": "Empleo EE.UU. (mar 2027)",
-   "detalle": "08:30 NY",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "bls.gov"
+   "fuente": "federalreserve.gov"
   },
   {
    "fecha": "2027-05-07",
    "categoria": "Empleo",
    "titulo": "Empleo EE.UU. (abr 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-05-12",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (abr 2027)",
    "detalle": "08:30 NY",
    "afecta": [
     "usdclp",
@@ -431,6 +353,53 @@
    "fuente": "bls.gov"
   },
   {
+   "fecha": "2027-06-06",
+   "categoria": "Petróleo",
+   "titulo": "Reunión ministerial OPEP+",
+   "detalle": "Decisión de producción para 2027",
+   "afecta": [
+    "brent",
+    "usdclp"
+   ],
+   "fuente": "opec.org"
+  },
+  {
+   "fecha": "2027-06-09",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
+  },
+  {
+   "fecha": "2027-06-10",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (may 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-06-15",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
    "fecha": "2027-07-02",
    "categoria": "Empleo",
    "titulo": "Empleo EE.UU. (jun 2027)",
@@ -442,6 +411,42 @@
     "brent"
    ],
    "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-07-14",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (jun 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-07-27",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2027-07-28",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
   },
   {
    "fecha": "2027-08-06",
@@ -457,6 +462,29 @@
    "fuente": "bls.gov"
   },
   {
+   "fecha": "2027-08-11",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (jul 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-08-31",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
    "fecha": "2027-09-03",
    "categoria": "Empleo",
    "titulo": "Empleo EE.UU. (ago 2027)",
@@ -468,6 +496,32 @@
     "brent"
    ],
    "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-09-14",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (ago 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-09-15",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
   },
   {
    "fecha": "2027-10-08",
@@ -483,6 +537,42 @@
    "fuente": "bls.gov"
   },
   {
+   "fecha": "2027-10-14",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (sep 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-10-26",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2027-10-27",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
+  },
+  {
    "fecha": "2027-11-05",
    "categoria": "Empleo",
    "titulo": "Empleo EE.UU. (oct 2027)",
@@ -494,6 +584,32 @@
     "brent"
    ],
    "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-11-10",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (oct 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-11-17",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY, con proyecciones económicas",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
   },
   {
    "fecha": "2027-12-03",
@@ -509,110 +625,27 @@
    "fuente": "bls.gov"
   },
   {
-   "fecha": "2027-01-08",
+   "fecha": "2027-12-10",
    "categoria": "Inflación",
-   "titulo": "IPC Chile (dic 2026)",
-   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
+   "titulo": "IPC EE.UU. (nov 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-12-14",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
    "afecta": [
     "usdclp"
    ],
-   "fuente": "ine.gob.cl"
-  },
-  {
-   "fecha": "2027-02-08",
-   "categoria": "Inflación",
-   "titulo": "IPC Chile (ene 2027)",
-   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
-   "afecta": [
-    "usdclp"
-   ],
-   "fuente": "ine.gob.cl"
-  },
-  {
-   "fecha": "2027-03-08",
-   "categoria": "Inflación",
-   "titulo": "IPC Chile (feb 2027)",
-   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
-   "afecta": [
-    "usdclp"
-   ],
-   "fuente": "ine.gob.cl"
-  },
-  {
-   "fecha": "2027-06-06",
-   "categoria": "Petróleo",
-   "titulo": "Reunión ministerial OPEP+",
-   "detalle": "Decisión de producción para 2027",
-   "afecta": [
-    "brent",
-    "usdclp"
-   ],
-   "fuente": "opec.org"
-  },
-  {
-   "fecha": "2026-12-25",
-   "categoria": "Feriado NY",
-   "titulo": "Bolsa de NY cerrada: Navidad",
-   "detalle": "Sin operaciones",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "NYSE"
-  },
-  {
-   "fecha": "2027-01-01",
-   "categoria": "Feriado NY",
-   "titulo": "Bolsa de NY cerrada: Año Nuevo",
-   "detalle": "Sin operaciones",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "NYSE"
-  },
-  {
-   "fecha": "2027-01-18",
-   "categoria": "Feriado NY",
-   "titulo": "Bolsa de NY cerrada: Martin Luther King Jr.",
-   "detalle": "Sin operaciones",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "NYSE"
-  },
-  {
-   "fecha": "2027-02-15",
-   "categoria": "Feriado NY",
-   "titulo": "Bolsa de NY cerrada: Día de los Presidentes",
-   "detalle": "Sin operaciones",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "NYSE"
-  },
-  {
-   "fecha": "2027-03-26",
-   "categoria": "Feriado NY",
-   "titulo": "Bolsa de NY cerrada: Viernes Santo",
-   "detalle": "Sin operaciones",
-   "afecta": [
-    "usdclp",
-    "cobre",
-    "oro",
-    "brent"
-   ],
-   "fuente": "NYSE"
+   "fuente": "bcentral.cl"
   }
  ]
 }

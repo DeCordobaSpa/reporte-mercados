@@ -9,7 +9,9 @@ apertura, máximo, mínimo y cierre de:
 - Petróleo Brent (USD por barril)
 
 Además lista las próximas fechas importantes: decisiones de tasa de la Fed y del Banco Central de Chile,
-IPC de EE.UU. y Chile, empleo de EE.UU., OPEP+, feriados de NY y resultados de empresas grandes.
+IPC de EE.UU. y Chile, empleo de EE.UU., PMI de China, OPEP+, feriados de NY y resultados de empresas grandes.
+
+Y los titulares recientes (Google Noticias) sobre cobre, oro, petróleo, dólar y geopolítica.
 
 ## Cómo funciona
 

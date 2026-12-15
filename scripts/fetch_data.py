@@ -8,6 +8,8 @@ Variables de entorno opcionales:
 from __future__ import annotations
 
 import datetime as dt
+import email.utils
+import xml.etree.ElementTree as ET
 import json
 import os
 import sys
@@ -170,6 +172,47 @@ def afecta_empresa(simbolo: str) -> list[str]:
     return ["usdclp", "oro"]
 
 
+NOTICIAS = [
+    ("cobre", "Cobre", "precio del cobre"),
+    ("oro", "Oro", "precio del oro"),
+    ("brent", "Petróleo", "petróleo Brent OR OPEP"),
+    ("usdclp", "Dólar", "dólar peso chileno"),
+    ("geo", "Geopolítica", "aranceles OR sanciones OR guerra OR conflicto mercados materias primas"),
+]
+
+
+def noticias(horas: int = 48, por_tema: int = 5) -> list[dict]:
+    """Titulares recientes de Google Noticias (Chile, español) por tema."""
+    salida, vistos = [], set()
+    corte = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=horas)
+    for tema, nombre, q in NOTICIAS:
+        try:
+            r = requests.get(
+                "https://news.google.com/rss/search",
+                params={"q": f"{q} when:2d", "hl": "es-419", "gl": "CL", "ceid": "CL:es-419"},
+                headers=UA, timeout=30,
+            )
+            r.raise_for_status()
+            n = 0
+            for it in ET.fromstring(r.content).iter("item"):
+                titulo = (it.findtext("title") or "").strip()
+                fuente = it.findtext("source") or ""
+                if fuente and titulo.endswith(" - " + fuente):
+                    titulo = titulo[: -len(fuente) - 3]
+                fecha = email.utils.parsedate_to_datetime(it.findtext("pubDate"))
+                if fecha < corte or titulo.lower() in vistos:
+                    continue
+                vistos.add(titulo.lower())
+                salida.append({"tema": tema, "nombre": nombre, "titulo": titulo, "fuente": fuente,
+                               "link": it.findtext("link"), "fecha": fecha.isoformat()})
+                n += 1
+                if n >= por_tema:
+                    break
+        except Exception as e:  # noqa: BLE001
+            print(f"Aviso: noticias {nombre}: {e}", file=sys.stderr)
+    return salida
+
+
 def main() -> int:
     ahora = dt.datetime.now(NY)
     dias = dias_habiles_ny(ultimo_dia_cerrado(ahora), DIAS)
@@ -202,6 +245,7 @@ def main() -> int:
         })
 
     salida["dolar_observado"] = dolar_observado()
+    salida["noticias"] = noticias()
 
     # Fechas importantes: calendario fijo verificado + resultados de empresas.
     hoy = ahora.date()

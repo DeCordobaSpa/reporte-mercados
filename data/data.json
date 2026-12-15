@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T04:04:20+00:00",
+ "generado": "2026-12-15T04:12:52+00:00",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -208,6 +208,208 @@
  ],
  "errores": [],
  "dolar_observado": [],
+ "noticias": [
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Cobre cae 2,59% a US$ 5,31/lb y toca mínimo en dos semanas en Londres",
+   "fuente": "Reporte Minero",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHREMndsMVRtUE1yblFPQVVYdG9iX21fN3NUTEVSS1ZWRnppLTUxNEtYVUQwZ1NNRjZ1MExPWWJSTHp6VldwTzNYcVFXc1l5S19RRXNVWmpNX3Nud19rbXFja0lwZERybDVNSW1IeUNnYXlHRDlfVE5PLUMtU25RUzNnRVFLUGFBdzRqeC1sR3Z1NDFNMDlGMHFaREszYUJIdDNnN1N0TU95MzQ5RGNxRmlB?oc=5",
+   "fecha": "2026-12-14T13:55:00+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Dólar supera la barrera de los $1.030 tras fuerte retroceso en el precio del cobre",
+   "fuente": "laconexion.cl",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzlhSTExWnNfcVdEYnNRLXBLUWhCZG5mYlFvT2dPRTNMSjk3bkJXWmJ2SW5ibmlucVJIazhOdEozbWRYdmFORlo2dUx2U3YzbTN3aTFZdmxGczUyRGRUQWNlZDM0OUdjRkxuRVJNcElLRzQ4TFN3dE5FcHYtb2Q4d2p1T1YzcE1LUHlRc1ZFVWN5NkMxYUpnNWFKdU1rdVJSSUJjZ3NDOA?oc=5",
+   "fecha": "2026-12-14T20:08:11+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Fundidoras chinas reducen producción de cobre: déficit de concentrado golpea mercado global",
+   "fuente": "Minería en Línea",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaWVzUTFQMXNLd0N4dV9RTkJuTW5WY3pfMjZxcVJWWFdXU0FXNEduNVBxellZZEpKMzhFaExmVWtpUnkxQlQ0Nk02cVZtVHlkTXNjNU5kX2FTLVJVdXNWUEpFUldKSmY0Y1VXV1Iwai1hdW4xUGlvaGdCdDlLZThmd0pwSlpXejY4TEZjdFd3UUM4N2VHN0JDd2pmUVl5NEQ5OGJ6XzhqN2JERUVmeE9EY2s4MWs2UFlPcWlUeEVnelEwZjE4?oc=5",
+   "fecha": "2026-12-15T00:46:09+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Dólar sube a $1.032 ante caída del cobre y recorte de las proyecciones para 2027",
+   "fuente": "Nuevo Poder",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFhHR244QjdxaVhnaEh4RUhBU3ZFR0lnNmVIODVYbGRtZjZhWnZkdmh0a1NqRHJDVUsyUE5YQzNfcHloSDIxbjdmMlhSSlBNUENQTW1mT1pfVnF1cHk4TXgyLWNyWWdnYVFZOTdoN215VXdiY0FxUEV4c0F0UG1EazFqT0thRXZGaTFhNEVtWFRua3Nza29RQ04zbjRqQ1F3RHZWVjlNMmdVZw?oc=5",
+   "fecha": "2026-12-14T17:51:00+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Cobre registra fuerte caída y llega a los US$5,30 la libra, además de presionar alza del dólar",
+   "fuente": "SoyChile.cl",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3FBUVA5Y3V3ZEdWeHRDb1NIbm1CaGRJc1hhblVhbWcwLUFpdkE0TXNXNTItQ1FZZ0hZbG4zc0FEcmVpUnpuRXhiSkF0cjN3T2pWT1B5UFZBbXVta3BzVThDejZRYVlVYzBVcDkzS2VxYUk3LVJ2UXZKdm56QTRfR2ZYR3lPcml3LWdOeQ?oc=5",
+   "fecha": "2026-12-14T18:34:55+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "India vuelve a comprar oro",
+   "fuente": "XTB.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0ZMb29vTlY5bThIN0lwazg0czhyWVhRWWE4V244OEhmeDVnaXBEVTR5NnVyanFrdEQ3RXNzTTFwUDBDZDBLeFdxVHJhaXJzRUxiNDYwcFd2ZHJrZ0hvZjNUdk8wSFY0TlVCYXBQQ3NOXzQxQkx0N3lNNmt3OWJVLWZWYmI0SDR4TzNxeWVsOF9pa3c?oc=5",
+   "fecha": "2026-12-14T18:58:14+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "El mínimo de noviembre podría volver para el precio del oro mientras el DXY alcanza su nivel más alto en 21 meses",
+   "fuente": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12VEQwR01wekMxRmh1N2dDVWw3OXhoRENBeHBwS1cwN09DLVphMEJkMWF6empIbENsOEJRdExNeXVzeE1pVVpXWHJ3WjNIc0RSbFZJNFRqeTlrckI0ZGJ6RGh4TVJpOUhhRTkwekhGcDBXTkJRN2JOQ2g2TDNiZw?oc=5",
+   "fecha": "2026-12-14T20:17:00+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "Oro Previsión del Precio: Los compradores del XAU/USD reciben apoyo de los menores rendimientos de los bonos e ignoran un USD firme",
+   "fuente": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdjNNUGxpbVROcHZERldKTXdadHl1WThnNm8wWVR5TG1mTXNnSmI4dzdUME9welk0dDhPY0pEVE55ajE4R056OFNJTmdRN2JYMUhIdVRoSDB4NlpZNFRPbUNfeTN4N2JRVWN5WEozcWthWW1lanJrNktBb24yenE1TGY1RkFwc2Rob0l3LTNUeVBqczAwOENFNGNSdDhLTmZRTXdCNGk5eTYycS1LNUUxbk9IX0tTV2JjQWRsNlN1SlFaeXAxY0ljTmNqYnk4cmRITUhHdUJpc2NJNURwLUFjVFFFVE5xa0Q1cnotQm1UNGt6ZmdUSk1mYXozOXk1eHJSclh6X214LXFGZDA?oc=5",
+   "fecha": "2026-12-15T03:38:57+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "McEwen obtiene US$35 millones pagaderos en oro para construir mina mexicana",
+   "fuente": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEVjZE0wUzJSZEp3emRJUlVqM3hmZ1dVZkE1dDVEMjhhbkFSLXlqWHpCbEZLbERLaXpNOV9YQlc0SEhOUmhuQzBob20zMU5yZEpERW9NNnA0VGxfeTFwVXZldE0yVlc0c3hnLW84X3VYM29XZlk3SXFLTWZnbG5fSE5kUU8xNHluNTZuUDM2WlhaSF8xc0Y3Z3BIckRDUGFfdElBWEdFVUZ2ekwwR2Z1Tl9DZw?oc=5",
+   "fecha": "2026-12-14T20:28:54+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "Trading por cuenta propia de oro mientras los futuros de oro caen por debajo de su área de valor hoy",
+   "fuente": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3lqSmZtc3lBN1ExTTB1NUptcHlhTGxyeVBUT2dvUnhBOVZialNXWXAwUzRmZkpkeDNlWDgzN04taGlWX2Y1OWxGUUxMM1BiazhFTkNUU0t6QktTREJjWjRJMkxyX3FOLVVqVnVZUHJ0MWg5RG05Y3o1d3JzS2FPV3NXV1I4aHNQZHp6UEREb09ma3BCUFQ3QVNfRWZnSFBaaGFIekwzSzgtYUpxdDVzN0xQLXN1QjYxNURRVzhtbklpb1B6M1NHc1BrQndVcldJV0dnQ01KQQ?oc=5",
+   "fecha": "2026-12-14T18:16:33+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "Previsión del precio del petróleo: ¿hasta dónde puede subir o bajar?",
+   "fuente": "Rankia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1NQUmpObWpHelRla2lyTUlCN2dtU0RJVXhYYWpQSC1DSGVPYXJBeEM1V0luZzIxMjNOaGlHdm9aR0RHTjY0TFRJdnhrVzBTSVZJWUJUSHlBa05XRk9DYlFuRTFHSTFsYUh3cllKZEhFNGNwemJoQzRaUlh3b3IzT2hXbFY2eWNJaHc?oc=5",
+   "fecha": "2026-12-14T08:21:11+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "OPEP mantiene el pronóstico de aumento de producción petrolera fuera de la OPEP+ en 2026",
+   "fuente": "El Periodista",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1l0YjZSbVFRenY3cllIWkg2bjh1Q2x2RExabDN6ZXVxOHUxZE1jQk55am9zTThzYWRBOWl0b2otMnJmNFRfTmFkMzlUcHZTVnRLaWk1dXFzY3lnelZzVWxjaVoxLVpKVzgyYVpIbllTcEI2ZVoxMUZreHFRVGQ5SzZMaXFMLWVNYVFlU0t3bkstWm9Rdy04OGhZYi1sbkgycDgzMWlkS1FadTM1dVB3cU1UT2pUZWRnd0k2TkRPR3lIQQ?oc=5",
+   "fecha": "2026-12-14T13:31:59+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "Precio del Crudo Brent Hoy. Cotización en Tiempo Real",
+   "fuente": "Mundo Petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IejJ2R0M5aHlXTmtLZzhZZTh6UkRWRkVWRTFFeUVOckhmQUo3dXQ1ZVZXRmxvWlE3YW5WOGJOX0R4cE5HUE8tV01xVG5RZUlFQ01lLUc3Y1ZWbHV0SGZmUGpMYw?oc=5",
+   "fecha": "2026-12-14T13:30:29+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "OPEP: Producción de petróleo de Rusia cayó en noviembre debido a los ataques ucranianos",
+   "fuente": "Rumbo Minero",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWjNsTWVXa1Z1cGRkN09YY1BaaGVEbVNSZ1B4WVhEcVU4dTAxLXJlZTZkNE9oLXlrUDVOaTFpaVRRTGhob2hCU0tkZExjZ0hZOHJyLWxjeTNqMUQtbVdhSzdLbzluOWhsSFdmUk5xTFN1Y0FDdFpTOS0weDl3cUlqRnpCZXlHcm5xN0t2dXdoVnZkRVFoZXNVOGhYaUhFcFJFT25qUWRQSHQ0R0RMRFBVSmxNejNwMjZoUkR3RmFGdzgzM3lhcm9J?oc=5",
+   "fecha": "2026-12-14T15:48:08+00:00"
+  },
+  {
+   "tema": "brent",
+   "nombre": "Petróleo",
+   "titulo": "El Brent se mantiene sin cambios entre el aumento de oferta y las tensiones geopolíticas",
+   "fuente": "El Periódico de la Energía",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVY5dTQtOUVfNW9TNFRIbldjd0lObVRJZjc1RTV3R0xma2FtZDJOUnEwXzF4SXQtWXhOb0dKR1V1UFdEcUZaWmh3cE5reUQ1alhyMWNsQnR0T0VVVW5Wc19Kb09SX3VWTFJITFNKdGZjR0dIM19CT3lhOU00WVhFdXFlY3gzZUhTR0ZieUtjb2NocWxmNFdDRWhFVzJLc05kWmdNTndqOTVMbWhuRmphVENVdzdkVmVFbk9VbGhnX1RMZw?oc=5",
+   "fecha": "2026-12-14T21:21:07+00:00"
+  },
+  {
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Precio del Dólar en Chile hoy: El Peso chileno alcanza máximos de tres jornadas",
+   "fuente": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb08zWm1taDZVZEtleEl3cGk4YWpfSHJGTFJfMG1OYVRMNDdPVnpKakg4eEdZVWJneExTeDQ4anF0SjcybTNhY21LbEVyb1NDeDlmTEFuS0Jwb2NmR2duMXV6RENRQ0JQZFp4a1htYW1YRmw5ZkVSWGE1dGI5WFdpM3RNQXdIUzFNTTdGWF9Ja1V2MnluUW1ZT2xVUTEzQjYyRE53VEhiTUdNRE1Ec21RZUdWU3ZyYmhEMmM0cFdhaTJIYUt3YXdJTQ?oc=5",
+   "fecha": "2026-12-14T15:00:02+00:00"
+  },
+  {
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Dólar hoy en Chile: abre al alza a la espera de la última decisión de tasas del Banco Central",
+   "fuente": "XTB.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNck1RdjVtaHplTm9naTlfc0hKWlRPVEVHc0VBR1M0bHBXVF9uV3FEejFfYTViM0FEdTlZeXVraThNMEZldzBmcmdZTGV5bU9vX005ck54VkpXLWI2cUFaRW5yTVpaUTFFd0hfbjhNNVFPNVdRelVNZ3ZrUmhZV3NEMFd2cW9oLXJFOHV2eGc0dGU4aFJLYnlNTURIbGNGSHhhV1NwNWVZVVUzQzBtbUVpbDRsSUw3c1RYRWR2azFiXzRXVFBZczFON0R1SjVBTmhNbkhnV1FmQV82N3VpUGFMNmI2R0xCSEMwSW04?oc=5",
+   "fecha": "2026-12-14T12:52:30+00:00"
+  },
+  {
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Precio del dólar hoy en Chile: cotización de cierre del 14 de diciembre",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaVc1MHZMa2hLMXl2OTRYSks2ek40QndpcVg5X0N3QjBqQlBTLXpZQ3VRXzdoUXE0VDVTSHNxT0o0MXAyLUVUWlFzM2FLbm5QVm1XYjc4c2M1aUpOSmlJX0dSbWhHS3BtX1A5d0RzbmF4ZmRGa0VPNjhlWlh6WFQ2dFQ4N2d4VnFlb1gwSHoyX2xZblBRQmh2dDE3TFY3VzZGcmxNMDg1anRGRjg2TVFrYmhKMFNVUdIB0AFBVV95cUxOWnBmSGZZYU9JNWtibUZCM3lvSFRKaU5kUko0c3BIQk5oVndqTFJZS1p1R0hZai1leHdhWDdQRmpTeEg1WkFwck5PYXFYbGNvZGNwMDFrRlp6U3dGQVg4Tkkzb2MwZnFRM01ucEFSeXFCNFMxQnZXNEhfVS1WRVJKR25RR2VraVgyNW13aUxKWk9mOExGRy10NmpPdTA5algyRDZqMDByeTYtb0V0dEJseW9Rd3NpUF84S0pnbFFRMEwxOUhDdV81NkJRU1J5WC10?oc=5",
+   "fecha": "2026-12-14T18:16:00+00:00"
+  },
+  {
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Dólar a nivel global marca siete semanas seguidas de avances y en Chile repunta hacia los $1.030",
+   "fuente": "BioBioChile",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPLTNxUEo0Q0hvdmR0ZDF1aFNxaTdUaWtwcmFYdWxGeUlNUTUwcF9zYUp5TUVlMUFPaHlmd3JzUi02LTV3ejJrSFZJWDVXZUNkb0s5OXlvblhsN0hXX3otX3E4aTBmSHNzRWI0cWFWclNnT1E2cmUwQU40MzA2bFdSbFhTUmwycldtUjUwd1ZVN1ZYWGtBQWw2aTk0UmN2LVVFclNBMGgxYXdxZm5FOGNVc1E5VEttcTg5VU85aFZhZ1VRZ2piYXJNV1dCMGU0RkNPZmNWVXZBZTdlRERPWXhSZGlzTl9LaTduWmlSVmNOTVBWUXgwemtvZl90a0YwS01PVVR2b2daRWtkZw?oc=5",
+   "fecha": "2026-12-14T13:52:14+00:00"
+  },
+  {
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Tipo de cambio abrió al alza este lunes ante fortalecimiento global del dólar",
+   "fuente": "Diario Estrategia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREVZRWQxYl9XQUNQc3FSM251aHBBc2REWG9qVTFZQlNEZlhIeTR5dUhpaGtiR0V6SWhjLW5SOHJnbUpFeU1xM1RJY0lmbVI2eG5keEF1UEVsbXpDZjBKRXRURUtoY0JRR2JvRS1RQ3BGYkRkbnctbjJuSTZvVlhZaHFLSzRjY0RCN2NlZFp6RkpyY2pORkN6YWFGd3ZHR0s3a0t2Y2cwRzBZZnlzZFU4TlRLenRBQ3JiYWxMTzFjUUI?oc=5",
+   "fecha": "2026-12-14T12:13:24+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Xi Jinping cuestiona los aranceles de Trump y advierte sobre los efectos del proteccionismo",
+   "fuente": "Rumbo Minero",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2p5UWl3b01FeXpGY0E0S3J1X3hRbUtBbTEtQ2NFSDZTOHFxUTJNVGNtLTk5ZC1qaFJQR09UNWZFbWI2dWZMTHR6aFM3M1dYdmNnU2VLQk13UmlWallsMW5mdWVFbkxKSHlfenFCNllYVDJ4cUJQTG9JWWNLTVJ2eE1za0tkVHFnWkRFVXlWaFVpRThzdWpaMmFPd1FRMG9yZzloU1lNNXl4cTE0SkxmaC1xeUVNZWxBQ0MwczQ4NHNMLUlqclpJS0lTd2Vvdw?oc=5",
+   "fecha": "2026-12-14T18:13:43+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Otro petrolero atacado en el Estrecho de Ormuz, pero este sigue navegando",
+   "fuente": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnAyU3ZNMF9BWks5TjY5dDRrSXltWFFJbDc5VDl2dGZ3RWFBTkRrVGtOWkFsV1U3cGhMUFdaYkRIZGE1ODZ4b3BRVUIzajlDLVBpaW9EelBDNm9rbFc5SWx1RjdrZGdjNkRQU1NzNHFhdGZFTllTa0FnTGlxLUxvb3RGRnZYRzVYRnczVm1kQjdrN2J3Ykk0eGExSEk0UWdnRmI4N3pTc01fUkkzTnFFVHhJSkN5ckJ1SVE?oc=5",
+   "fecha": "2026-12-15T01:19:04+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Ideas de trading Ammonium Sulphate FOB China (Argus) Futures (Apr 2027): CBOT:AMSJ2027",
+   "fuente": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12SXRwUWFwVlFlWGtERVBJa3VEaGJYOHBDRF9mVkstT1Q1U1VKblpZejNjeDRHQW1YRlVlSUI2NjNNaTBJQ0hXOEhWaXAtdXNULW9aMW1nQW1QM1JqbG1pLUUwR2YxUXRFdFlkcFRTeDZCbVRCOWJrRERR?oc=5",
+   "fecha": "2026-12-14T16:38:23+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Trump y Xi exponen sus diferencias en el G20 a semanas de vencer la tregua arancelaria",
+   "fuente": "AgroLatam",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHlwakF0Y2Yxbzl4ZDlsRV8tYmtDQU9xaFRIMmluR25wdk5YT3BrRl9zRVJqU3UtVlY2WEhTenJLSG5BNTdudUIzM0wtdG5kN3ROLTYxclhldDQ3bkxoZ2xtTmY3MldZMHRIYWtvbHRwTFprbjRyWHJSU2dqUTFZTW9OM3d5Z2JUTDAyWHJrdFBRS1dYc0djbVRKdDdUOW9Lem5wRkpsRTFlZ1lWR2NTUnYxbFNraHpLd2hqR0U2U01iemxjTy1yNTln?oc=5",
+   "fecha": "2026-12-14T18:34:24+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "La industria química del carbón de China se resiente por el alza de los precios de las materias primas",
+   "fuente": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkhqX0tuYmdZLXNzQnFPS1c3QkJCWW9qbmhQUkRjLVczZEN3MnZBelVUb1FmOGwxUzhOWDIwbVNSN21URERDc1plQXlpeW5RZ195R0tPOG1oNTFzS2ZNNThKdmdGSTZFSGtNRWFGTXNpVkdZTXh5Ml9UekhnNHJtbDI5MVJnQjdtZzlxbXVNWEVKbVRwVGlvM2htelVtdlNUaVRxOTBtLU9WajBPUmwwYWlWZGpBeDhuNlB6dHlBaHFXYmk3b2FmU3Z5QUtDWlRUSGx3ZExHNlhhcHpzUVZrM3lKbUJpdTVQOHA4SQ?oc=5",
+   "fecha": "2026-12-14T07:40:00+00:00"
+  }
+ ],
  "eventos": [
   {
    "fecha": "2026-12-15",
@@ -231,6 +433,17 @@
     "brent"
    ],
    "fuente": "NYSE"
+  },
+  {
+   "fecha": "2026-12-31",
+   "categoria": "China",
+   "titulo": "PMI manufacturero China (dic 2026)",
+   "detalle": "Fecha aproximada (se publica el último día del mes)",
+   "afecta": [
+    "cobre",
+    "usdclp"
+   ],
+   "fuente": "stats.gov.cn"
   },
   {
    "fecha": "2027-01-01",
@@ -316,6 +529,17 @@
     "brent"
    ],
    "fuente": "federalreserve.gov"
+  },
+  {
+   "fecha": "2027-01-31",
+   "categoria": "China",
+   "titulo": "PMI manufacturero China (ene 2027)",
+   "detalle": "Fecha aproximada (se publica el último día del mes)",
+   "afecta": [
+    "cobre",
+    "usdclp"
+   ],
+   "fuente": "stats.gov.cn"
   },
   {
    "fecha": "2027-02-05",
