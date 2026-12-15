@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mercados 5 días</title>
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Mercados: 5 días hábiles NY</h1>
+    <p id="actualizado" class="muted">Cargando…</p>
+  </div>
+  <button id="recargar" title="Actualizar" aria-label="Actualizar">↻</button>
+</header>
+<main>
+  <section id="resumen" class="resumen"></section>
+  <section id="instrumentos" class="grid"></section>
+  <section class="card eventos">
+    <h2>Próximas fechas importantes</h2>
+    <div id="filtros" class="chips"></div>
+    <ul id="eventos"></ul>
+  </section>
+  <p id="avisos" class="muted small"></p>
+</main>
+<footer class="muted small">
+  Fuentes: Yahoo Finance (COMEX/ICE), Twelve Data, Banco Central de Chile, Fed, BLS, INE, OPEP, Finnhub.
+  Datos con fines informativos.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

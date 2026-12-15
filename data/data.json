@@ -1,0 +1,357 @@
+{
+ "generado": "2026-12-15T03:58:30+00:00",
+ "dias": [
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-14"
+ ],
+ "instrumentos": [
+  {
+   "id": "usdclp",
+   "nombre": "Dólar",
+   "unidad": "CLP por USD",
+   "decimales": 2,
+   "fuente": "Yahoo Finance",
+   "serie": [
+    {
+     "fecha": "2026-12-08",
+     "apertura": 1027.93,
+     "maximo": 1027.96,
+     "minimo": 1027.8,
+     "cierre": 1027.91,
+     "variacion_pct": 2.18
+    },
+    {
+     "fecha": "2026-12-09",
+     "apertura": 1027.84,
+     "maximo": 1028.05,
+     "minimo": 1022.24,
+     "cierre": 1027.71,
+     "variacion_pct": -0.02
+    },
+    {
+     "fecha": "2026-12-10",
+     "apertura": 1022.76,
+     "maximo": 1031.93,
+     "minimo": 1022.39,
+     "cierre": 1022.76,
+     "variacion_pct": -0.48
+    },
+    {
+     "fecha": "2026-12-11",
+     "apertura": 1037.05,
+     "maximo": 1039.24,
+     "minimo": 1028.88,
+     "cierre": 1037.05,
+     "variacion_pct": 1.4
+    },
+    {
+     "fecha": "2026-12-14",
+     "apertura": 1009.16,
+     "maximo": 1032.89,
+     "minimo": 1009.16,
+     "cierre": 1008.76,
+     "variacion_pct": -2.73,
+     "dudoso": true
+    }
+   ]
+  },
+  {
+   "id": "cobre",
+   "nombre": "Cobre (COMEX)",
+   "unidad": "USD por libra",
+   "decimales": 4,
+   "fuente": "Yahoo Finance",
+   "serie": [
+    {
+     "fecha": "2026-12-08",
+     "apertura": 5.52,
+     "maximo": 5.5545,
+     "minimo": 5.4965,
+     "cierre": 5.5025,
+     "variacion_pct": 0.61
+    },
+    {
+     "fecha": "2026-12-09",
+     "apertura": 5.5375,
+     "maximo": 5.6075,
+     "minimo": 5.5095,
+     "cierre": 5.5785,
+     "variacion_pct": 1.38
+    },
+    {
+     "fecha": "2026-12-10",
+     "apertura": 5.579,
+     "maximo": 5.579,
+     "minimo": 5.4325,
+     "cierre": 5.475,
+     "variacion_pct": -1.86
+    },
+    {
+     "fecha": "2026-12-11",
+     "apertura": 5.437,
+     "maximo": 5.475,
+     "minimo": 5.3865,
+     "cierre": 5.389,
+     "variacion_pct": -1.57
+    },
+    {
+     "fecha": "2026-12-14",
+     "apertura": 5.4115,
+     "maximo": 5.4115,
+     "minimo": 5.235,
+     "cierre": 5.235,
+     "variacion_pct": -2.86
+    }
+   ]
+  },
+  {
+   "id": "oro",
+   "nombre": "Oro (COMEX)",
+   "unidad": "USD por onza",
+   "decimales": 2,
+   "fuente": "Yahoo Finance",
+   "serie": [
+    {
+     "fecha": "2026-12-08",
+     "apertura": 3805.2,
+     "maximo": 3826.3,
+     "minimo": 3778.9,
+     "cierre": 3797.1,
+     "variacion_pct": 0.32
+    },
+    {
+     "fecha": "2026-12-09",
+     "apertura": 3784.1,
+     "maximo": 3881.2,
+     "minimo": 3740.0,
+     "cierre": 3801.8,
+     "variacion_pct": 0.12
+    },
+    {
+     "fecha": "2026-12-10",
+     "apertura": 3857.7,
+     "maximo": 3867.1,
+     "minimo": 3702.9,
+     "cierre": 3745.8,
+     "variacion_pct": -1.47
+    },
+    {
+     "fecha": "2026-12-11",
+     "apertura": 3704.9,
+     "maximo": 3763.1,
+     "minimo": 3662.3,
+     "cierre": 3743.7,
+     "variacion_pct": -0.06
+    },
+    {
+     "fecha": "2026-12-14",
+     "apertura": 3756.3,
+     "maximo": 3770.5,
+     "minimo": 3675.8,
+     "cierre": 3689.6,
+     "variacion_pct": -1.45
+    }
+   ]
+  },
+  {
+   "id": "brent",
+   "nombre": "Petróleo Brent",
+   "unidad": "USD por barril",
+   "decimales": 2,
+   "fuente": "Yahoo Finance",
+   "serie": [
+    {
+     "fecha": "2026-12-08",
+     "apertura": 89.52,
+     "maximo": 90.93,
+     "minimo": 89.16,
+     "cierre": 90.75,
+     "variacion_pct": 0.96
+    },
+    {
+     "fecha": "2026-12-09",
+     "apertura": 90.81,
+     "maximo": 91.41,
+     "minimo": 89.23,
+     "cierre": 89.7,
+     "variacion_pct": -1.16
+    },
+    {
+     "fecha": "2026-12-10",
+     "apertura": 90.1,
+     "maximo": 90.85,
+     "minimo": 88.93,
+     "cierre": 90.18,
+     "variacion_pct": 0.54
+    },
+    {
+     "fecha": "2026-12-11",
+     "apertura": 89.44,
+     "maximo": 89.53,
+     "minimo": 83.74,
+     "cierre": 84.77,
+     "variacion_pct": -6.0
+    },
+    {
+     "fecha": "2026-12-14",
+     "apertura": 84.5,
+     "maximo": 86.17,
+     "minimo": 84.44,
+     "cierre": 84.78,
+     "variacion_pct": 0.01
+    }
+   ]
+  }
+ ],
+ "errores": [],
+ "dolar_observado": [],
+ "eventos": [
+  {
+   "fecha": "2026-12-15",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2026-12-25",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Navidad",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-01-01",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Año Nuevo",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-01-08",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (dic 2026)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-01-08",
+   "categoria": "Inflación",
+   "titulo": "IPC Chile (dic 2026)",
+   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "ine.gob.cl"
+  },
+  {
+   "fecha": "2027-01-13",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (dic 2026)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-01-18",
+   "categoria": "Feriado NY",
+   "titulo": "Bolsa de NY cerrada: Martin Luther King Jr.",
+   "detalle": "Sin operaciones",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "NYSE"
+  },
+  {
+   "fecha": "2027-01-26",
+   "categoria": "Tasas",
+   "titulo": "Banco Central de Chile: decisión de tasa (RPM)",
+   "detalle": "Comunicado 18:00 hora de Chile",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "bcentral.cl"
+  },
+  {
+   "fecha": "2027-01-27",
+   "categoria": "Tasas",
+   "titulo": "Fed: decisión de tasa (FOMC)",
+   "detalle": "Anuncio 14:00 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "federalreserve.gov"
+  },
+  {
+   "fecha": "2027-02-05",
+   "categoria": "Empleo",
+   "titulo": "Empleo EE.UU. (ene 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  },
+  {
+   "fecha": "2027-02-08",
+   "categoria": "Inflación",
+   "titulo": "IPC Chile (ene 2027)",
+   "detalle": "Fecha aproximada (INE publica cerca del día 8)",
+   "afecta": [
+    "usdclp"
+   ],
+   "fuente": "ine.gob.cl"
+  },
+  {
+   "fecha": "2027-02-11",
+   "categoria": "Inflación",
+   "titulo": "IPC EE.UU. (ene 2027)",
+   "detalle": "08:30 NY",
+   "afecta": [
+    "usdclp",
+    "cobre",
+    "oro",
+    "brent"
+   ],
+   "fuente": "bls.gov"
+  }
+ ]
+}
