@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T04:13:31+00:00",
+ "generado": "2026-12-15T05:25:22+00:00",
  "dias": [
   "2026-12-08",
   "2026-12-09",
@@ -13,48 +13,47 @@
    "nombre": "Dólar",
    "unidad": "CLP por USD",
    "decimales": 2,
-   "fuente": "Yahoo Finance",
+   "fuente": "Twelve Data",
    "serie": [
     {
      "fecha": "2026-12-08",
-     "apertura": 1027.93,
-     "maximo": 1027.96,
-     "minimo": 1027.8,
-     "cierre": 1027.91,
-     "variacion_pct": 2.18
+     "apertura": 1028.58,
+     "maximo": 1030.41,
+     "minimo": 1027.47,
+     "cierre": 1028.41,
+     "variacion_pct": -0.01
     },
     {
      "fecha": "2026-12-09",
-     "apertura": 1027.84,
-     "maximo": 1028.05,
-     "minimo": 1022.24,
-     "cierre": 1027.71,
-     "variacion_pct": -0.02
+     "apertura": 1028.38,
+     "maximo": 1029.36,
+     "minimo": 1019.75,
+     "cierre": 1022.55,
+     "variacion_pct": -0.57
     },
     {
      "fecha": "2026-12-10",
-     "apertura": 1022.76,
-     "maximo": 1031.93,
-     "minimo": 1022.39,
-     "cierre": 1022.76,
-     "variacion_pct": -0.48
+     "apertura": 1022.57,
+     "maximo": 1039.85,
+     "minimo": 1021.91,
+     "cierre": 1035.04,
+     "variacion_pct": 1.22
     },
     {
      "fecha": "2026-12-11",
-     "apertura": 1037.05,
-     "maximo": 1039.24,
-     "minimo": 1028.88,
-     "cierre": 1037.05,
-     "variacion_pct": 1.4
+     "apertura": 1035.42,
+     "maximo": 1041.98,
+     "minimo": 1021.35,
+     "cierre": 1024.86,
+     "variacion_pct": -0.98
     },
     {
      "fecha": "2026-12-14",
-     "apertura": 1009.16,
-     "maximo": 1032.89,
-     "minimo": 1009.16,
-     "cierre": 1008.76,
-     "variacion_pct": -2.73,
-     "dudoso": true
+     "apertura": 1022.75,
+     "maximo": 1039.72,
+     "minimo": 1017.67,
+     "cierre": 1032.43,
+     "variacion_pct": 0.74
     }
    ]
   },
@@ -207,7 +206,48 @@
   }
  ],
  "errores": [],
- "dolar_observado": [],
+ "dolar_observado": [
+  {
+   "fecha": "2026-12-15",
+   "valor": 1030.7
+  },
+  {
+   "fecha": "2026-12-14",
+   "valor": 1031.2
+  },
+  {
+   "fecha": "2026-12-11",
+   "valor": 1029.09
+  },
+  {
+   "fecha": "2026-12-10",
+   "valor": 1024.18
+  },
+  {
+   "fecha": "2026-12-09",
+   "valor": 1028.39
+  },
+  {
+   "fecha": "2026-12-07",
+   "valor": 1035.9
+  },
+  {
+   "fecha": "2026-12-04",
+   "valor": 1026.1
+  },
+  {
+   "fecha": "2026-12-03",
+   "valor": 1024.61
+  },
+  {
+   "fecha": "2026-12-02",
+   "valor": 1031.93
+  },
+  {
+   "fecha": "2026-12-01",
+   "valor": 1034.97
+  }
+ ],
  "noticias": [
   {
    "tema": "cobre",
@@ -268,10 +308,10 @@
   {
    "tema": "oro",
    "nombre": "Oro",
-   "titulo": "Oro Previsión del Precio: Los compradores del XAU/USD reciben apoyo de los menores rendimientos de los bonos e ignoran un USD firme",
+   "titulo": "Precio del Oro en la India: Cotizaciones del 15 de diciembre",
    "fuente": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdjNNUGxpbVROcHZERldKTXdadHl1WThnNm8wWVR5TG1mTXNnSmI4dzdUME9welk0dDhPY0pEVE55ajE4R056OFNJTmdRN2JYMUhIdVRoSDB4NlpZNFRPbUNfeTN4N2JRVWN5WEozcWthWW1lanJrNktBb24yenE1TGY1RkFwc2Rob0l3LTNUeVBqczAwOENFNGNSdDhLTmZRTXdCNGk5eTYycS1LNUUxbk9IX0tTV2JjQWRsNlN1SlFaeXAxY0ljTmNqYnk4cmRITUhHdUJpc2NJNURwLUFjVFFFVE5xa0Q1cnotQm1UNGt6ZmdUSk1mYXozOXk1eHJSclh6X214LXFGZDA?oc=5",
-   "fecha": "2026-12-15T03:38:57+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXRVM0ZtYW51aEZTTlFqQUxyTnRhNXh2WmF0cU92dS00WTRYYVotdmtxSGVtMmJiRVhoMjdUX185WC0yS1NpSEdxd0ZIMmhDbEJfcUk2cDZUam5GM3JXVUVyRlYxcXlmN1NIc1dvWkFrTEdqc0tzVmhrLVRpcnNQM2RCWFM1V0ltUkhXdDBHUWNkWVJOSWYtdGZOYzk4OS1CMEozR1RGZzN4RFcx?oc=5",
+   "fecha": "2026-12-15T04:35:25+00:00"
   },
   {
    "tema": "oro",
@@ -300,10 +340,10 @@
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "Previsión del precio del petróleo: ¿hasta dónde puede subir o bajar?",
-   "fuente": "Rankia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1NQUmpObWpHelRla2lyTUlCN2dtU0RJVXhYYWpQSC1DSGVPYXJBeEM1V0luZzIxMjNOaGlHdm9aR0RHTjY0TFRJdnhrVzBTSVZJWUJUSHlBa05XRk9DYlFuRTFHSTFsYUh3cllKZEhFNGNwemJoQzRaUlh3b3IzT2hXbFY2eWNJaHc?oc=5",
-   "fecha": "2026-12-14T08:21:11+00:00"
+   "titulo": "OPEP: Producción de petróleo de Rusia cayó en noviembre debido a los ataques ucranianos",
+   "fuente": "Rumbo Minero",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWjNsTWVXa1Z1cGRkN09YY1BaaGVEbVNSZ1B4WVhEcVU4dTAxLXJlZTZkNE9oLXlrUDVOaTFpaVRRTGhob2hCU0tkZExjZ0hZOHJyLWxjeTNqMUQtbVdhSzdLbzluOWhsSFdmUk5xTFN1Y0FDdFpTOS0weDl3cUlqRnpCZXlHcm5xN0t2dXdoVnZkRVFoZXNVOGhYaUhFcFJFT25qUWRQSHQ0R0RMRFBVSmxNejNwMjZoUkR3RmFGdzgzM3lhcm9J?oc=5",
+   "fecha": "2026-12-14T15:48:08+00:00"
   },
   {
    "tema": "brent",
@@ -316,10 +356,10 @@
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "OPEP: Producción de petróleo de Rusia cayó en noviembre debido a los ataques ucranianos",
-   "fuente": "Rumbo Minero",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWjNsTWVXa1Z1cGRkN09YY1BaaGVEbVNSZ1B4WVhEcVU4dTAxLXJlZTZkNE9oLXlrUDVOaTFpaVRRTGhob2hCU0tkZExjZ0hZOHJyLWxjeTNqMUQtbVdhSzdLbzluOWhsSFdmUk5xTFN1Y0FDdFpTOS0weDl3cUlqRnpCZXlHcm5xN0t2dXdoVnZkRVFoZXNVOGhYaUhFcFJFT25qUWRQSHQ0R0RMRFBVSmxNejNwMjZoUkR3RmFGdzgzM3lhcm9J?oc=5",
-   "fecha": "2026-12-14T15:48:08+00:00"
+   "titulo": "Precios del petróleo se acercan a mínimos de 4 meses; el suministro, bajo la lupa",
+   "fuente": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnRsY3hIeUZHN1BIWFRaUFkzY0ppb1BFaFhDVVByMEVBaEZrTXV1R1hPZkd6QTdVd29uTUJ0bnlvZDM3M25ZTmZpZ2FVNUpRU3FuU3hFcUt6VGFIWTBHU3NSX3RsSUlwUkQwQU9mZV9QR1JLQ3M2ZURZOUVIVmFxOE5fcTVvVldjSExRTGs5bGxJaE4xSnlqNHdDSTJncjg4TUFPazNkdU9KZUVoaUQ4RkdoeFdNYmtSSzdRMm5QS2xSN0dQYWZGMWxWamZ1UQ?oc=5",
+   "fecha": "2026-12-15T03:50:00+00:00"
   },
   {
    "tema": "brent",
@@ -364,10 +404,50 @@
   {
    "tema": "usdclp",
    "nombre": "Dólar",
-   "titulo": "Tipo de cambio abrió al alza este lunes ante fortalecimiento global del dólar",
-   "fuente": "Diario Estrategia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREVZRWQxYl9XQUNQc3FSM251aHBBc2REWG9qVTFZQlNEZlhIeTR5dUhpaGtiR0V6SWhjLW5SOHJnbUpFeU1xM1RJY0lmbVI2eG5keEF1UEVsbXpDZjBKRXRURUtoY0JRR2JvRS1RQ3BGYkRkbnctbjJuSTZvVlhZaHFLSzRjY0RCN2NlZFp6RkpyY2pORkN6YWFGd3ZHR0s3a0t2Y2cwRzBZZnlzZFU4TlRLenRBQ3JiYWxMTzFjUUI?oc=5",
-   "fecha": "2026-12-14T12:13:24+00:00"
+   "titulo": "Dólar en Chile: sube y se afianza sobre los $1.032",
+   "fuente": "Identidad Correntina",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkg4WmtxWHAzLU5hejZEMmw1bkRIcDh3UWw1eUk4NmtORFg2QnVKSk85bXdEVXFadmNzTVMzeDRGRWV5dDRSRXRPN1VBdU5VWk5laXV6X0dUaFZjVTdRdTc2Q2gxT2VHMXFTTllwZVRpdS1EeGxYdG8tRVd0ZE1uS21TT1ZUT3h2S3lxTFNGT1owanc0N21uU2t5WjZ4aE95V28yTndn?oc=5",
+   "fecha": "2026-12-15T00:04:37+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Xi Jinping cuestiona los aranceles de Trump y advierte sobre los efectos del proteccionismo",
+   "fuente": "Rumbo Minero",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2p5UWl3b01FeXpGY0E0S3J1X3hRbUtBbTEtQ2NFSDZTOHFxUTJNVGNtLTk5ZC1qaFJQR09UNWZFbWI2dWZMTHR6aFM3M1dYdmNnU2VLQk13UmlWallsMW5mdWVFbkxKSHlfenFCNllYVDJ4cUJQTG9JWWNLTVJ2eE1za0tkVHFnWkRFVXlWaFVpRThzdWpaMmFPd1FRMG9yZzloU1lNNXl4cTE0SkxmaC1xeUVNZWxBQ0MwczQ4NHNMLUlqclpJS0lTd2Vvdw?oc=5",
+   "fecha": "2026-12-14T18:13:43+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Otro petrolero atacado en el Estrecho de Ormuz, pero este sigue navegando",
+   "fuente": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnAyU3ZNMF9BWks5TjY5dDRrSXltWFFJbDc5VDl2dGZ3RWFBTkRrVGtOWkFsV1U3cGhMUFdaYkRIZGE1ODZ4b3BRVUIzajlDLVBpaW9EelBDNm9rbFc5SWx1RjdrZGdjNkRQU1NzNHFhdGZFTllTa0FnTGlxLUxvb3RGRnZYRzVYRnczVm1kQjdrN2J3Ykk0eGExSEk0UWdnRmI4N3pTc01fUkkzTnFFVHhJSkN5ckJ1SVE?oc=5",
+   "fecha": "2026-12-15T01:19:04+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Trump y Xi exponen sus diferencias en el G20 a semanas de vencer la tregua arancelaria",
+   "fuente": "AgroLatam",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHlwakF0Y2Yxbzl4ZDlsRV8tYmtDQU9xaFRIMmluR25wdk5YT3BrRl9zRVJqU3UtVlY2WEhTenJLSG5BNTdudUIzM0wtdG5kN3ROLTYxclhldDQ3bkxoZ2xtTmY3MldZMHRIYWtvbHRwTFprbjRyWHJSU2dqUTFZTW9OM3d5Z2JUTDAyWHJrdFBRS1dYc0djbVRKdDdUOW9Lem5wRkpsRTFlZ1lWR2NTUnYxbFNraHpLd2hqR0U2U01iemxjTy1yNTln?oc=5",
+   "fecha": "2026-12-14T18:34:24+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "La industria química del carbón de China se resiente por el alza de los precios de las materias primas",
+   "fuente": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkhqX0tuYmdZLXNzQnFPS1c3QkJCWW9qbmhQUkRjLVczZEN3MnZBelVUb1FmOGwxUzhOWDIwbVNSN21URERDc1plQXlpeW5RZ195R0tPOG1oNTFzS2ZNNThKdmdGSTZFSGtNRWFGTXNpVkdZTXh5Ml9UekhnNHJtbDI5MVJnQjdtZzlxbXVNWEVKbVRwVGlvM2htelVtdlNUaVRxOTBtLU9WajBPUmwwYWlWZGpBeDhuNlB6dHlBaHFXYmk3b2FmU3Z5QUtDWlRUSGx3ZExHNlhhcHpzUVZrM3lKbUJpdTVQOHA4SQ?oc=5",
+   "fecha": "2026-12-14T07:40:00+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Elmet Group recibe una inversión en acciones de 250 millones de dólares del Departamento de Guerra",
+   "fuente": "Investing.com España",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUFFheDFGMlduajFmQUgwbUV0Y1E2eHd2QjJWQTBxMmZMRkZibVp1bzBPclUzYi1oaDRCT0Y4ZXpETHVUSlg0dWNvRjQ0eVhMZXJFM21HeVg5T3BLMWQ5X2hUeldCZDZKRTl6R0NxeFVLc3dLUTEzRWJSY3NiV1J6cnV1UXJIUEpMdVVtbkxJRjE0a1VsNVpLRmdabGIxU1lSSDkxeTI3ekpkT0dVVW9CZjhNU0UzbjVNWWI2SGNlcFgyY1JoVkY0aDYwVC1WOFgzaWJsTGw5SG1sUkUxbUpHYzhGWDhpaTl6?oc=5",
+   "fecha": "2026-12-14T22:46:00+00:00"
   }
  ],
  "eventos": [
