@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T02:49:23+00:00",
+ "generado": "2026-12-23T18:38:59+00:00",
  "dias": [
   "2026-12-16",
   "2026-12-17",
@@ -206,88 +206,63 @@
   }
  ],
  "errores": [],
- "dolar_observado": [
-  {
-   "fecha": "2026-12-22",
-   "valor": 1005.62
-  },
-  {
-   "fecha": "2026-12-21",
-   "valor": 1013.92
-  },
-  {
-   "fecha": "2026-12-18",
-   "valor": 1012.7
-  },
-  {
-   "fecha": "2026-12-17",
-   "valor": 1009.79
-  },
-  {
-   "fecha": "2026-12-16",
-   "valor": 1023.86
-  },
-  {
-   "fecha": "2026-12-15",
-   "valor": 1030.7
-  },
-  {
-   "fecha": "2026-12-14",
-   "valor": 1031.2
-  },
-  {
-   "fecha": "2026-12-11",
-   "valor": 1029.09
-  },
-  {
-   "fecha": "2026-12-10",
-   "valor": 1024.18
-  },
-  {
-   "fecha": "2026-12-09",
-   "valor": 1028.39
-  }
- ],
+ "dolar_observado": [],
  "noticias": [
   {
    "tema": "cobre",
    "nombre": "Cobre",
-   "titulo": "Minem: cobre y estaño registran caídas en su cotización internacional este 22 de diciembre",
-   "fuente": "notiperú",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYThyZTFtTkRHNkk5T0ViaUdsLURYQWJMdmVDUDM1dXdkSUhyMEZmLVowQURvTUgwMmgyR2xEekU2bk5OdTI3RGNJa1N4b09qQ2FLOHJlRDZIT3IzcmZUWVo4QVpXX3dTSWYzRnBCQ1BsQXRmTlo1MkowOFFSZUZodkk5VTB0Y2NpXzVNM2QwaEdHeXJiR1VIX25FcnNzanNPMm1BZ2xvb3k3RnRvbHhuVGg2MGcwcTBFYUpRYW5iM1QtX2xBRzByckVzbHZSV3Vqd3dCV2lCMkdURWM?oc=5",
-   "fecha": "2026-12-23T02:02:06+00:00"
+   "titulo": "Precio del cobre fluctúa ante renovadas preocupaciones por las restricciones de EE.UU. a los chips",
+   "fuente": "Bloomberg Línea",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjVDczZPQUREcFRRdFlPczRNbzgtWUk1ZFphUjJMWWFPZGFfZHM5ajBuSzdWRXhQUEZzeEtHY1dVV1VyN3MtUkhYd2FDX3M2QktmTnlJYWFkUHpnR3lodlczVTdNTzFWV0dld3lndW5raXFYaDFIcjJZU3AwQkdRNndXMmNXMUNUZnlNQlJGa0xwcGxuYlF3d3RCcHFBUzZxbS02N0FqZElibUM4NXJwdFBzMmlFSUxqRG9Db3hDZFZkdExFRnhPb3JvV3VOSk9QRVAw0gHnAUFVX3lxTE1nZm05UEFLRk43bm5BOGtVQ016WFpqbFJ0VE1GWW1XVjRNMlJYMTBibVZLbW1qeVhmaWVueUNPMlFPT1dfQzhRVXFyVGp2eUpMR2gxX0djOXJQbkJZUVFuV3IxS3ZKdzFrRjZxd3lSSzVpOG1oYkZwaHp5cTFGRmwxeFJfOUgtUE9JOUNWZ1cwRnpaOE1LWlhxVDhsZExPRjJRSkNJTExkdEIyTlo5NVRqOUdKd3hXSVFzcGZNa1JfM2ZtUDV5V0pJN3NwRnFoYkZPWVVJU0RpY0JrZGRqUUFJNUpVRHdqVQ?oc=5",
+   "fecha": "2026-12-23T11:00:29+00:00"
   },
   {
    "tema": "cobre",
    "nombre": "Cobre",
-   "titulo": "Cobre cae bajo US$12.000 por restricciones a chips en Estados Unidos",
-   "fuente": "Reporte Minero",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREhoNjJDcVJLSXdEeFRjYmtMeW5JNWZfdjktUzFvTWJHXzNxSTQ4bFdiTmNkMzRPYW5zUzJua2UtdEdxRUZRdEZaRzBWTWllaHFLSEhJRHBlaWZ1SE5pYlJiOW1LajJ5VGJzOFVfTjZqLU5YSV9BdFNhRzJyYUVUSnZVTzJLZVZnaFMyOXdvNTRhOWJDa3hNTmxodWMzdXpyd1k4azZrb1E4U28?oc=5",
-   "fecha": "2026-12-22T16:29:00+00:00"
-  },
-  {
-   "tema": "cobre",
-   "nombre": "Cobre",
-   "titulo": "Cobre bajó este martes en la BML",
+   "titulo": "Cobre cerró con leve baja este miércoles en la BML",
    "fuente": "Diario Estrategia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkxSRnE0RThJeGlFVlUtdXZBa2k1SXdLMW1fMTZ6ODJQNHVmZ3J1Ym1PNHNZYjlkd2N3QWJNajRtdGllaVBEYUlhVEdmcTVJTTc3RTFaMzZwS2czVDZyVXhFTGZaSG1EcmtESkhRYVJOOW9qUlNqN21kUEdVcmFmcE1mc0R2bVlsX1E?oc=5",
-   "fecha": "2026-12-22T14:25:55+00:00"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUtNNE1OLWEyRnpBTnlxcGxTdldlSzZGQkZ3b2ZPWUZ5X3JPQ21mSWhWWmhJamxFamlUNzRLdWV5cDNyVU5USlRHc1dhV1pvbm9YbmhzS0RHd2hIY0RqUGVhSll3bElmWFppb2VQTGtFOEFKZF8wT2RZMDBxSUFUYmVSc2FBb01zU0x6eDhLOWgwWmVScVhmVEVKTWM?oc=5",
+   "fecha": "2026-12-23T15:47:18+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Precio del cobre: Julius Baer mantiene su apuesta para 2027 pese a la caída de 20% desde su máximo",
+   "fuente": "Canal ViaX",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTktvSFJrUjhnS0llOGNhMDM3MXJ4M3NmMkZFRTI1R0xDdGhqY2o5MDFlckZkUGp4bTQtRnMydUZzYTRCZFBORW1TOExuQ3VxajhVU0JRZmdSQU53emkteG9aZEtLYXV2bnlhSVk1a2lrRlk1X1BOM2Y1SUdwLTUtNEJzX2NwNVFnTEhTR0hWM2hTRkUwWDdWZjlhWFg1bHZJMmlpQ1dCSFBPS1VTQWV4T045VU5CY3hGMGxzS3FRc2lxMkF3NFVZ?oc=5",
+   "fecha": "2026-12-21T21:05:27+00:00"
+  },
+  {
+   "tema": "cobre",
+   "nombre": "Cobre",
+   "titulo": "Dólar hoy en Chile: cotización de cierre del 23 de diciembre",
+   "fuente": "Infobae",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2FQRmg4U25uTnVoRW53WnU0dTI0WFh6NEZObU5oQm01ZGJaV0xJQ0owb1RuQm9YdzN3R1lXd1Q5dmE0OGd6WUQ0VHR0NHpNTmRzVlprdU1RbWpfekJKOGhadV9jRHRvX1dEbFB3YnU4SWtNZDgxdGpua25QRjBZLVgxSHdaUklmZ2xYcGlNUlowUEYtYXFVWTJOQWtBcktMRXdxaDd2RdIBwgFBVV95cUxPMVNObDA0ZS0zSFM2OW9lckN0NEZvYzRoY2ZrNjkwS0FfRU83VUR1ajQ5X1FReTBUX3c4NW5yR2hfdS1LTHEwTEp6RGFwMUVvSnN6MTZMNkF2YkxLeGhkd2c0ZmxjVzZvTHdzTlFsZHdZWXJTRVVEOFM0UEVSbmd2d2M4OGxSQnllOHdZclpRZHpaVHlGSUtBSkNMdHBObk5mVjY5QnJQbXg4TXpPcGEwbURENG5NMzVQWkNyWGY4UExqQQ?oc=5",
+   "fecha": "2026-12-23T18:16:00+00:00"
   },
   {
    "tema": "cobre",
    "nombre": "Cobre",
    "titulo": "Análisis del precio del cobre: perspectivas y oportunidades para 2027",
    "fuente": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZklUbDBpMktDMnV2ZFRJTWFYX1FZaFI1Rk9PeDRUS0lReXhEWGs0OTFpRHRfVnNSQkNhaWo2R09mMnF6dWJEWTlpSzZ0bzJtWmZLNnNpemU2cHpac0NmeW5hTGQ0UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYzVUSktGblBtRXFhQTlGTTdNRGZqQ3VoQVM0T1F5WnFQaHpQYTZUckdiYXpPZ2RES0pSRzhqSThfZWNGQm83clFNTlFGdXNXTmZadldCY09KUTROOGlycm1GU2xBTndwNDZ5dTVGSEZQSFFzQnVxeDNlMk9icTA?oc=5",
    "fecha": "2026-12-22T11:40:56+00:00"
   },
   {
-   "tema": "cobre",
-   "nombre": "Cobre",
-   "titulo": "Dólar cae $9,47 en Chile y cierra cerca de $1.000, impulsado por la recuperación del cobre",
-   "fuente": "Hora12",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS19qdkJOSjdnR0lra2h4SC0yTnZBd045TFBZODYxWkluY3JUVTdYYXhSU010aUJ4MkZoUzdfSWlvMnB0MU50LU5hN1hSOFBFbmZ2TzF0akprU3o4cXBIaHlxUllFS1pGaHdPdU9hczJmLWlqMjVUTWU4ZHJmRHVIc0JpRG03YWFvaWhMbUcwRDdHeXN4MUc4OEc5dE1jUlpROThoWWpnTFZZRnczMm1SS08zRGRQQ0k?oc=5",
-   "fecha": "2026-12-22T21:13:36+00:00"
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "Precio del oro rebota 0,3% a la espera de la inflación de EE. UU.",
+   "fuente": "Rumbo Minero",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNksya1d5MzczT0dIUXVkUVhWWVItanY5RVBkU2FCSWl6cUg5Uk1LY3RTOHJkalpMRW5DMlJ2aHNFdDZCRUlFRHFkdmFiVnM0ZW9OZXBjUmJSNUlaRkNHVy14ZmtRWU1ISFdELVltWUdrVHZDR19kQTBuUGtSUXl3SDBUeFdGWVZoRnowelVseWtOVWlHT2hhdFVYTHhDSnZJMDZQYTZtQWtYSDR5QUNac2xIcTUyMFlRWUhRVQ?oc=5",
+   "fecha": "2026-12-23T11:50:03+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "Mi análisis navideño del precio del oro para traders de swing: Por qué $3,631 podría ser el punto de inflexión (video)",
+   "fuente": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeFBORXNabGNWd1FSMW90ZzQ5TjRrNWxNUUtCZHlRd1hRREhqS19BV2Vwb1lsRFVjRWUtc0ZhSFdTUzFRcFNFT1YxUTFOTHVTVEQ1MVRvZEhaXzNXSE40N2NEVUVLVzExeDZmV2UzV0dCby04MUpfZVpjZm9HRTdYdGZscWc2OEFncFlVMzExclpPUjdOQlU1NDJnY1ZxRXBQM0l6bFA2VVRfTmVheDBET1FZa0NtZ1NvTUNZczVnTG1VcEZNVkNDbHBDdkFWUW1ucEdTX0lwZzNvSXpzcnpqdG9kZ0JaOFUxZEVIZEpyQUQ?oc=5",
+   "fecha": "2026-12-23T14:06:48+00:00"
   },
   {
    "tema": "oro",
@@ -300,42 +275,26 @@
   {
    "tema": "oro",
    "nombre": "Oro",
-   "titulo": "Precio del oro cae por debajo de US$ 3.600 y toca mínimo de tres semanas",
-   "fuente": "Rumbo Minero",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFZ3ZzhvT3NKRW9mSk9ueUM3cXRNREpyR1VwTUpXcmxEWmJVN0I1b0JnZzJVc3RxLXAxTG51NnE4cmh2VXpMeUZiQ3FsVUNXUjdkNjZUWDBJX2J2czEtSnhTTDhoUmIxQ0NsY2dDV0lRSVVCOUEwQnZ0c1RzZWtwT0NhcWl6MXlDNU5UclZhZ3F1S3VSWU9NcFVxZnRVUi0zNFRj?oc=5",
-   "fecha": "2026-12-22T13:12:19+00:00"
-  },
-  {
-   "tema": "oro",
-   "nombre": "Oro",
-   "titulo": "Tía Rica ofrece histórico precio del gramo de oro: alcanza los $30 mil en sucursal de La Serena",
-   "fuente": "http://www.diariolaregion.cl",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YaVJveklHU0FGRktiaVVONnRHMVkwMFR1WV81VnRtVnNuME9zRmtBdFlncHhwQ0t6X1BOUWo5MDJNRjZhcERZZnV6b1lmUC03?oc=5",
-   "fecha": "2026-12-22T09:11:58+00:00"
-  },
-  {
-   "tema": "oro",
-   "nombre": "Oro",
-   "titulo": "El precio mundial del oro se debilita mientras el mercado prevé que The Fed suba los tipos de interés",
-   "fuente": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeFZNUXpIclB0b2w2blA2Vm5ZOG8wNkFmZFdZZ1ZkTmdMeUZNcmFUNVVscjM1bUhwdVBZLVZFc0FKLVNJMVJ5LURFSzZnbVQxY1B5dUtXbmJmYVVoSFNROEtFYUFqX01HUVF0OUVDYkdNdm1sbjR4M2E0c194c01kdGVwUG5CVnlpWmhzWWVacDhuUEJlYk1WMG5DbmpHRHl3cmxaQWNMc0VjWEJNMlAtYVA5eHVMN3pvVm5la216TzNBRjgya1ltUC1QbVBOZlp0cHlLQkl5cWFlSVVRaW5TU0Y5S0FQbDF1eUlJ?oc=5",
-   "fecha": "2026-12-23T00:25:00+00:00"
-  },
-  {
-   "tema": "oro",
-   "nombre": "Oro",
-   "titulo": "Previsión del precio del oro (XAU/USD): Una corrección más profunda pone el foco en un soporte clave",
+   "titulo": "Previsión del precio del oro (XAUUSD) y la plata: La probabilidad de una subida de tipos alcanza el 83 %, ¿podrá el oro mantener los 3.568,22 dólares?",
    "fuente": "FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS1pzZXRXTlo5RHFhMDl1alpoaGtfQ1ctVDRWUHpSRm5qbkUtbFI0dl9YY0EtRE91LUxzVjJ2UjhTVDJVcEF1cjZqalNHUXA5S09sdjE3VFNwaEhZOE1Ta0tKQTFjbFE5MTJyamNoWlFSV0IxNkRwRS1JMEpFeU9Nd1ZnWG5ESzJpQnZhaVAxR2JPZXpUeGZKcTV3b1hmTk9lOHlWVVo5SXkxeHdQVS1tZDA5anh6UlpXdmxvcFRRLUU0N1BDTGdlV0FOTzR1WlMzSU14a3A3c2xQY0x0dlIw?oc=5",
-   "fecha": "2026-12-22T22:14:33+00:00"
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOZXNvdWlZb1BhQ3U4NTRTWU5zVWRNdmRVUnM1WlB6enBJMGxmS3YtRnlSdEJLbC1JSXlaVTRhcUZLM3NFQXlBVEJrc0s5VC00ckpIVVVHVnlubk9SOG50SDBEZkwyTVB4VTQyT0NXRXUtU1lqcUpJVHhJTmVVb1hUTDBiUTZiUUU1R1Y1SkJpbTgtQTBLUWpacC12UnRzMWw4SDYxZ280UmEtbWxJVnEyLVp4cDAwU0NPUnEzcGN4czBCYnBsRjZhZzVvX0lCaVVoVE4zajJUWTgyQWN6UFpqcjdpWE5Vc21UTkQ5SlFlcVJrQUdWM3dLbVB5VnphTWtSRGdKaEVza1BfaHotNi14Vm1ZaVFVT2lwclE?oc=5",
+   "fecha": "2026-12-23T07:07:34+00:00"
+  },
+  {
+   "tema": "oro",
+   "nombre": "Oro",
+   "titulo": "3 factores podrían impulsar el oro en 2027, pero antes hay 3 obstáculos",
+   "fuente": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fd3pqd09hVlFIMjd3WXhVekJ3NkVSLTVhUmNiVk9EM3JOemZVcjNyc3NKZjF1WGJpdkdOZU9hVzdPNVZPTlFENVlrVTJ2VDlsVXg5U3F4ZkVMUGk2VGM1aS1QWm9Udy13d0ZvcWl3RGxPbnVaSWJuUGczNFM?oc=5",
+   "fecha": "2026-12-23T12:00:00+00:00"
   },
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "El Brent sube casi un 4% y roza los 94 dólares por los ataques a petroleros y la tensión en Ormuz",
-   "fuente": "El Periódico de la Energía",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa0RpYXc5VEhWUVlxM2NuTThkZzdjdW9LYzdqRlVXbU5xWWhwUTZPdy1fZjZKYmhhQnNodkF6N21WakxtZG5OMThCSDRNSF9ZSmlfaXJzZnhwSEZxcE90bDlmZXBIX0hYLWpjMmpEUWgxVmw3SmZ4YnRhc0hFNnZDS3h4dDVOdlpDRldfV3lkTk5pTW5XSlR2Q0sxLS1Rd0M2VHVpWmFia0dTOEpDYkdNS0NJc1JldFBFN3QxN2s1ZEQzY29LSjVlc2k2VlI?oc=5",
-   "fecha": "2026-12-22T15:53:08+00:00"
+   "titulo": "¿Qué es el Brent? Precio y referencia en 2026 | GOS",
+   "fuente": "globaloilshock.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5UXFHS1pPQmtmVXQ0ZjBUdmtxUjdpODZPcFdENjgzTjg1aTJiVnVqMktlUk9BWEF5dktJSGlRX3YwM3V4V08zMm1QZlFmSFJYbmtwSVBLd1U?oc=5",
+   "fecha": "2026-12-23T11:50:34+00:00"
   },
   {
    "tema": "brent",
@@ -343,31 +302,31 @@
    "titulo": "Precio del Crudo Brent Hoy. Cotización en Tiempo Real",
    "fuente": "Mundo Petróleo",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IejJ2R0M5aHlXTmtLZzhZZTh6UkRWRkVWRTFFeUVOckhmQUo3dXQ1ZVZXRmxvWlE3YW5WOGJOX0R4cE5HUE8tV01xVG5RZUlFQ01lLUc3Y1ZWbHV0SGZmUGpMYw?oc=5",
-   "fecha": "2026-12-22T15:22:01+00:00"
+   "fecha": "2026-12-23T12:03:04+00:00"
   },
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "Petróleo amplía su repunte ante nuevos ataques a buques en Medio Oriente",
-   "fuente": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0dFQWlHMmVRY25nNkpvSTRLMEdDVWJheTVDX1VObjhuaFlDMEswX2dtZXo5NmRyMllwSFFKdG14VXdUVEN0YUN2WHFrUFBrMWlzTHJjRGJyMmZoMEF1WW9mM3lBN24yNUtIZDFEZTlZMzBwNGtldURtNXc0QW5mRjVaTzE4Y2hORWs4dGNPOEd5MWg5dmxUbVNFcnU1Z1UtV25rZTdMdlctMTNzekJMeHE0ZkVoclZQeGc?oc=5",
-   "fecha": "2026-12-22T11:02:11+00:00"
+   "titulo": "El petróleo Brent se ubica en US$ 84,78 por barril en diciembre",
+   "fuente": "Data Portuaria",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTVwejVrZ1Z6bmc4OGpoQ3JkT1VuWmZEWG5rZlBRaWFjTFF1Wlg1cmlKekxJQ1hXZTRnQjdvdjhzRjBzRHJqWVNRbDBoNHI2YkVQZU9MUlNZeGdQd3BxR2JRbkpqbWhmZ01QSVJ1MlphRkZOWGpwUmNDVzU2Tm90bXd0QWt2WDVYWmhET04zcVBQUndQYVhVcHBOR0V0cXR6VU9GaXdTbU5zQ1VQVGdBcGNZRFZtTTNuWnhaVw?oc=5",
+   "fecha": "2026-12-23T18:16:37+00:00"
   },
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "El petróleo Brent salta más de 3% y supera los 91 dólares en la previa del encuentro Trump - Eisenkot",
-   "fuente": "MDZ Online",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcEFFN0tXd1Roek1qbENlZ0lmaEpySjQ2anY4QjYybGtLUFdYWVZ4aWlTb0xxNjI0V3VQSjN0Tl9QbG9Jc3haMTd2clhEZHd5NW9JZkFGdnFRQ3V0NmZMUXdLdEpoOENlRzdDWGhiVTZvTDQxX3lqTHNPV1VTNTVOeHMzVTdLeFhDMnI4NTNULUItYk5Mb0pKVjMwdXZrT29aWklWdk5NZUZDY19aZ0gyM28wRzRtU2RiZHNwOFFjaU5YQ3hXNEItZEUyOFpGRWQ0WkJVSk5Pa2J1dVJleHdsalJ0MFdQTGpN?oc=5",
-   "fecha": "2026-12-22T20:22:45+00:00"
+   "titulo": "Noticias del petróleo: El WTI y el Brent caen después de que Trump descarte un nuevo ataque contra Irán",
+   "fuente": "FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRfajNZdDFxTWFrSU1Sa0U0bUstQ25nUFJ4blNRQUFWc2ZvOGMtYTRKcGR3UmlUNlptMmdkaG1rUlI1WE1LQlk0cjN6N1VwT2g4YUFJMjZRMkdIVnFkRjZFaTZHRHhGdldrd1d3ZE9vZ283N3d0c0Uxdk0zN1R6ZmVtMHp1aGJTTHBJU1hTeVJRLUJZd2JDRFpESlp2QTBadGo0V3p0bTJKZXBCdHc1VFJfZFpyY3dpSmNQT1lYbXM2anBDcFNLQ1lvZnBNQ0tWLTh4THNXcEk2bHF1NXJaZ2xONkhMQQ?oc=5",
+   "fecha": "2026-12-23T13:28:50+00:00"
   },
   {
    "tema": "brent",
    "nombre": "Petróleo",
-   "titulo": "Brent supera los US$93 por barril, el conflicto en Oriente Medio impulsa los precios",
-   "fuente": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVpYZTlMSW9WbDVvb1k4WWpsRVdFaTNIckJVdXJGdXJ5bWtHa1NtNFg5Q0tDbk1CS0FHbTJfU25MaFRPYjFJOFk1YmNnMDdvV0lUQzRFTWNWVDRodXdjcURYeTEwVDdYa2RnTFNINWJzaGM0QTJYYTdaVldONjJFeEVLam9BQXZWbFY1VzBmS3FleHh2ZFFDTGZnVDBCV2xNcTZmLWxxN2RwcjRfTWRRNWdIQWN2ZktlUUQzemlOVk9zTEtj?oc=5",
-   "fecha": "2026-12-23T02:00:00+00:00"
+   "titulo": "Brent rebota casi un 14% en una semana: ¿vuelve el petróleo a 100 dólares?",
+   "fuente": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PT1VDMUpRekR4bTZtLWhuS0YyV0JSelljbEZCZUFSNHdReklNeWo2S2o5cHl4eUlVTmZCUGxRcVFtSWFHSnkyZVlITTFHZFJ1czIxVlpLUTZaRVZnZ3FMM2hpdXJUUQ?oc=5",
+   "fecha": "2026-12-23T05:49:00+00:00"
   },
   {
    "tema": "usdclp",
@@ -380,26 +339,18 @@
   {
    "tema": "usdclp",
    "nombre": "Dólar",
-   "titulo": "El dólar despega en la jornada y cierra próximo a los $ 1.020 a medida que la crisis ambiental por Los Bronces entra al radar de los inversionistas",
-   "fuente": "Diario Financiero",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LeU5vOXFGVERQRXVIS1lMb0lXdlNWTndLTWtnSllWM21jOUViM0hxNlRiN3dtQ0dWc3ZuOWRDQWtuY0doamQ1aVdYMEkxZmJxRUxBVUtxVVNBV2Z3TzJyWnV0U3dOR3c?oc=5",
-   "fecha": "2026-12-22T19:04:00+00:00"
+   "titulo": "Capitales extranjeros entran al juego del peso frente al dólar",
+   "fuente": "MasContainer",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3BScF9RaFd2emo2clA1WWZkOGxMSVZFSEEyVmFwSlF6Q1RlM3MzQzBvLVRnN0YtaGRucVQ0azBneF9JbWdsZUs3dlpOa0Z1dGp6SnZFU1YtRHNFX01nVmg1OUQtN2pVRE5GbElOUExmVWI1WHJEZDFyU3d4MmJpMGNKNFBxOGc0anY4TDNzaFl0QQ?oc=5",
+   "fecha": "2026-12-23T11:16:34+00:00"
   },
   {
    "tema": "usdclp",
    "nombre": "Dólar",
-   "titulo": "Precio del dólar hoy en Chile: cotización de cierre del 22 de diciembre",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGlCNVlkc1dBQlNtZVQ4Y2U2UFo1WHhMMGE3N2tYNnR0VHRINGNmYVhZWTRuR3hPbFVGZFlRUklBdHdBZjV4QkdUenJBdkZrYnRlV2VWakh3Q001NlNRV21PM0xJN3diX09mcnQtVW5OQkVrRFU0Rm05cGVTU2FINFJMbWpnbXNiUVEyNXV3SHNNUHI3cWo1VUhGUTlnTXctd1F5eXJSdWV3WlhOdHgzeUdWMjRVd9IB0AFBVV95cUxQZWNLdHk1dzAwOFBKdHo0bUJBM1lyNkdXbnBjZnFEUUVreGdrU2xfQ0d0UmYzOXY5YWpjYjJOZHVvclRCUnFTM2hrdlR1dnIzTU5PVEZoc1JDckNMMjNOWnFRNlBKaFRwcFV6cld1QXI1WVZFT1lYSzhtOVBtdW8yUW52VnBUSkkxV1U3YVdTY002SFJCUEx6YndiNmJGRkxsWldoMmV3bG5FVGJSbGIydjV3a0JhTlVNQXVyNDFzbUJ5Q2doX1BRNFIzT3B1UEd4?oc=5",
-   "fecha": "2026-12-22T18:01:00+00:00"
-  },
-  {
-   "tema": "usdclp",
-   "nombre": "Dólar",
-   "titulo": "Dólar repunta con fuerza y roza los $1.020 mientras los inversores se apuran a comprar la divisa",
-   "fuente": "BioBioChile",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV3JORGdXcG5qM2dxbHAxX3FEdmx6X3BhZ3NQNXFjcTluNEJqa04yNzk2RWtNc1llcERrN095YmhnZldncU1UMlNGeVR6dmFPbm1sS3ZSWXZVanBIQTB1VzJHMEV1V0RwY3ZXRXNZMlZCY0k1TVR2OTFudWFqdkNndzI1X3gxQmk3YUtVcnRhLXgzRGdlSS10ZGNVRThBY1J1UHkyNDczSXl0OVJybUllN21adUJILURndXlHS1M2QjZYcG1tdzZsXzQxUk84NHM4U0lIZFNvNXQzekhWVVg3d3hxYU1xbmdHVWppbE5UYlphdFBlOFc3MFZlemUwQ0JvZ0pqQTVNQQ?oc=5",
-   "fecha": "2026-12-22T18:13:21+00:00"
+   "titulo": "Tipo de cambio abrió estable este miércoles",
+   "fuente": "Diario Estrategia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFNTT0pGeTViVVRSbV92THEtbDY3QzlmWHZ2VXRyVG1fNUlHdjdJOFA1NFB2LUpXY3ZpYTFvYlVnRTRvNVBLX2VIdTlMR1dOQ2w4ZjFyQVozaEZpazJUSHFwVW9EcGNLTml5ZWNZQmV6aHc2ZEU4eENvM09EUFpUT1doUGU4MW5pVXR5Z2daNmZpc2EwcDRnZmxuRks?oc=5",
+   "fecha": "2026-12-23T11:58:09+00:00"
   },
   {
    "tema": "usdclp",
@@ -410,44 +361,52 @@
    "fecha": "2026-12-22T21:32:18+00:00"
   },
   {
-   "tema": "geo",
-   "nombre": "Geopolítica",
-   "titulo": "Los flujos de petróleo de Ormuz parecen débiles, pero las exportaciones del Golfo se mantienen, según datos de Goldman Sachs",
-   "fuente": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORU4xVlNrMzhIQkhIY1l0dWdSNlM2QzhXMFp4ZThGcVpyVGI1WlM2emtuTTljWFB0RjhVWWZzRk52ZjZmZHg1S0tRQlF3cjJac1BGN2pScjduMTFxOWNrNUlONEhWbzZUcmV3Z2ZoWnRBU0YwbXlidEFlRkpuVEV0NmdQeERPcnBnUXB6TTBqX0VRUWJWZlVVQ3NoSU1jb2dfQW9CaUV5ZnR3Vy1MY0tPTWpHS3A1Y2c2ejJ4R3hUcXFyWDA3WEx5cDBBVVJDSHdMQjV3Q1FnYzVtVU5iQ1RydXdkby1LdkkxZThOTXUxYlNaejNiSXM3OHVINzY?oc=5",
-   "fecha": "2026-12-23T02:05:05+00:00"
+   "tema": "usdclp",
+   "nombre": "Dólar",
+   "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
+   "fuente": "Diario Financiero",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoMi0zRFdKVzBSVkxva3VTNzNRdDBWSm9FYUpWOUFTQmk5SE44dk9LR0ZYOTBKUmt5TW5CU0tSVjVqaTN2c1g1WXEzeUFTaFAtVi1DZDcwNTdsV3RFaXdiOE91Mlo0NkE?oc=5",
+   "fecha": "2026-12-21T19:01:00+00:00"
   },
   {
    "tema": "geo",
    "nombre": "Geopolítica",
-   "titulo": "Planificación para el próximo año: Ideas de inversión de PIMCO para 2027",
-   "fuente": "Funds Society",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTJwb0VQaUp2V25wWnZMWFMyS0pTcVVCTTBUVzNZR0pDMEV2Z1ZDdG1Mb1pVRm15NnlLZU1zY190OGk2Q0s0NjFhWUdrTVBybG9LSDk4Q1lfdzdfYk1wVFRXSUdmc1hvcEROakdPQnc5NE9kSmFqUUYxak43bnBqT2J0RXFLRGgwVEpEQWlUQkdfQXVUVllkOVY3aV9nQ0hEMlduSXFGMVZNQjE5emwwRXljcFJJMEdQUmVjTg?oc=5",
-   "fecha": "2026-12-21T07:00:27+00:00"
+   "titulo": "China exhibe su control sobre las materias primas estratégicas para fabricar chips multando a dos empresas de Japón",
+   "fuente": "EL PAÍS",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZFpjTUhlTW91NWtTLUtuSVhOMC05enQ2NjVYV2lsR1NqODd6bWc4cmNWbnVubXl2TV8za2NlcklKVzVkdng3WUlZZUVhSTNlQURvdklTRmI4VWdwWHkyVlRwellRX1dtZWt3U2tiSlAyT3hjTVlVNnhvQndjbWZZTVlBN1RHSmxWcXR0R2ZzNV9jdU1RUElYeVBwTzNsWGpSb0FZOW1tQ0prQlZYaDZKRDQ4OTVSWnZEdzEtNUh5ZGlYOHNfQlM1MlJuUE5kNnM1eVM0N09sOFdDX2M1U2d0SVNQMXZQZ09NQ25nYk80MmI1UFhxWlHSAYoCQVVfeXFMUHVtVTJ6RGtVM3dhOE1sNlhoLW9RQXc2VldyVEotUEM5NTZXazZVUkZxWWgxQ0lxWmVfeE1pTTNpa3NNQ0ZkLUNNQ2RkLTVHbWpkNkpnQ3VHV2RVcHhKVS11WkxWSERDbDR5em4zb3FvdTJxZ1A0Y1M5T0l3eDBMcE9IRzFqaXlpcTBkMEloMDlHMkF3Yjk4Q0hjcjBGaWFNSDAwaVFhbHNfTDdZSjBQNHBUOVpES3UtYlc1TVAtNG8yTkItZTYyVUI2SGJONVJ2dUJiTU5mTlA5Q09CNlNFMXBscDZJQTBQNzRDUVA0M2RlX3BHM3gyeVhqdzZCY2FFSmtScGxsWWNrSnc?oc=5",
+   "fecha": "2026-12-23T10:38:20+00:00"
   },
   {
    "tema": "geo",
    "nombre": "Geopolítica",
-   "titulo": "Sector agropecuario cerraría 2026 con una caída de 4% y seguiría a la baja en 2027",
-   "fuente": "La Tribuna",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRE04UmIzSTJ0NUVIenBSMW5RUC04NC12WXlqanljNHluZ0VZOXk2TXVLc0REOFViaWEyZFVuSlVIcGxwUmJTSDhWUVJUOFM3TXMtZ2FncFJLd0Rsdk1pcXBCS1N0M0ZmSW5qbGZqUnc4TXVnaDhtWnZKVTB1NkVHMUVUUkE0NWJBM2pmYlktbGpUSE42czVPVnBheEJpTVN3YmljUXMzVUVhS3BqQmFXSDcxZmZic2JfeUdhOEZtYTB2T3QyVmFYUEEza1kyZ3Z40gHYAUFVX3lxTE9IWEtLNkZKYkZqTG9xOXA0QTNqRTJEX1VJV015UjVuc2JfbDFQMTRETlZrNWZnd3YwU3A1NzFHWnNITzE2RUdkTWVNZVRPMHZjVWNKRk1FSU9KclhEVzBtLTljRkgtNlZrc3E3Z3Z4WFZ4aTQ1N3V1U3FXcW83Yi1YRkowc2drUi1zUG1tSTBENWJRWm40Y3dTXzRUTWk0aFZZV1hFaFg5a3dpZl9faUZDMFJIZE43Zzl5OC1IRU9rcGxLdU1sYVR6aHlUcjVHa0F2WWtycGNaZQ?oc=5",
-   "fecha": "2026-12-22T18:02:24+00:00"
+   "titulo": "La guerra en Irán ha provocado un profundo cambio en los mercados energéticos, dice el jefe de la AIE",
+   "fuente": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVZqTlNhaGFUSWxZV0tjOWRnckpHeHZRdi1DQlNuLTNxeXhKZ1BnOUh0XzNZei1QR0x4RzhLLVVJTHNQakxLVGYwTk9SczRpVEtlYWVrR1hyLWNZMm1nd2prSjY4NGtOUzNMemdEcUlkTlNXeGZGMWJVRGhqRWx6WEh6Y0x0alpyQTZJZEVJY083bFho?oc=5",
+   "fecha": "2026-12-23T09:33:26+00:00"
   },
   {
    "tema": "geo",
    "nombre": "Geopolítica",
-   "titulo": "Guerras, economía y paz",
-   "fuente": "El Economista",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkE3WEd3dlAyQmtUb2lrXzRXZ3ZXeFhSQnJGVmJDaUJvWVU1YTlwdWtOWUpjZW9CcUFUN3l3WEdDU1paOGVOUU1ZNWdRR3daa2ZId1k5NmdfN3E2NjR2MFl3ZndvbXdWQ25LZkZZMWtETW9YMGhvMUhMSG9wTG10ekJldjZVU1JE0gGOAUFVX3lxTE1aek90bmwyR1BWS0lZZXR1aE5ZSE9RTUllZmczV3hSU3RydXJleDhoczBMejBZYmVYbjF4SnJZRnRBLVBUaG45eDRuUkdvQVEyV2k2Vjg3eHFtQjJSbDItcng4dWdmUnVCWmMyZWowZTVyOFI4MU91ZjdueFFEY0RGTHkxaUFCV01JTTViN0E?oc=5",
-   "fecha": "2026-12-22T05:00:27+00:00"
+   "titulo": "El Congreso de EE. UU. aprueba prohibir las apuestas sobre muertes, guerras y atentados en los mercados de predicción",
+   "fuente": "WWWhat's new",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHg2RG95RUEwcUI5U2tOZlJCMlYwR3FJTGRNME9yczhCZE41RlFaZjE4bkVJdWJwM1puNUxFU1VFa3lPeU11ZU9pSjhJWjdlbGNnRG1wbzhlY25SUG13dWV3VUZOaGRpUGVZWFpvSUNkaDVYN2QzazFkT3AydnBmelBuUHUtNzZ1ZHBrQzVhZVM3M2FUSjdHekhjSEFfUHhkSFVB?oc=5",
+   "fecha": "2026-12-23T17:05:36+00:00"
   },
   {
    "tema": "geo",
    "nombre": "Geopolítica",
-   "titulo": "EE. UU.: signos de recuperación de las exportaciones de cerdo en octubre",
-   "fuente": "3tres3.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0hUaFNpYV80ZHlWemVlcnN3RGN3N01jM3h6RDBLcU43eUxhampLZEpiNmIxSDl0SDg4Rl9mNFBlS2xWZDlLV2RjNGVUWkt2OFBlMnE5MFQ5NklwSDQtNXBKZGFOc2VuM3RBbGZrcG1PTXlXR2RCQjV5WlBDcjNNcm04RFJXTnRMdUZmb192WVZVOXlhZE5oSTRIUnVlQVFEa2hfNzlsT01Wak8zUWc?oc=5",
-   "fecha": "2026-12-22T23:08:25+00:00"
+   "titulo": "Trump dice que la ley de chips probablemente causará una guerra comercial",
+   "fuente": "Investing.com España",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmVHQVpvT3lPeVo0MkVPUXhSa3lncEVqQldOZFBqWTNodEU1bHYweW5kWVhrNDNQYWVRR2FqamZEaWQxNmJTR1pwMlhBQmxfcXQ3MGt2VjFMY01zWk5fUG5wSnpkb05jM2wxanBMUkJqVDlKTmRFSXAxWlJmNXdweG1nZFQyQ3Y5bTQxOWVCZlRmaTVTY2lvY2hmdm9LbHNsaGNGMlkySGZmZWJ4V3BOVFNPdHlSUjByeTZ2NlFkSl9Gdw?oc=5",
+   "fecha": "2026-12-23T10:42:00+00:00"
+  },
+  {
+   "tema": "geo",
+   "nombre": "Geopolítica",
+   "titulo": "Oro y cobre lideran las perspectivas de recuperación de las materias primas en 2027",
+   "fuente": "Estrategias de Inversión",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2xLS1BFMnJSNVdUX1p3b0lvazFWc0VzeEdYTzhxNllEeGt1Qk8yRHVDUTBJMGV5Z3ZFT0RCWUNQVVVGY0dfZjRYa05lcDVxSE9zUExfaGVyaVdDX0JBd0ljRG40Q1R0MHhxSDlzVGp0WVFuSG9uZTFXMml0d0g3RlplZmtxVGQ3YlRwbktwMEx1Y2o1UkVhUGM4b0VIZmhDMmhjV3hBVk5HUjdnNnQyTDJaTlVBdkUwenVwNWFlXzVxYkVFZkg2RdIBnwFBVV95cUxQQ3ltWTJ1UG15em43cm1rRnE1ZlBjXzRoMUZqcDdpRjlQSGY0Y1diR0ROV19COGppVE1qMWhVVUJJWm4zdEhoWUNoUnU1MEZJek1td3l4SncwNGJiTzNmQVVaaFBlZjJyaHJhQUNfUXVLUW1CS0tZX2FDRE41ZG1HU3hUcUxDWUhPS3RvdTlkd05tcXVCUzhJMjR5ZUExSlk?oc=5",
+   "fecha": "2026-12-23T05:40:00+00:00"
   }
  ],
  "eventos": [
